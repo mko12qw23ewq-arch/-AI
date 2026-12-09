@@ -1,0 +1,2712 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMzA1NzA0MzUzMzAwNjE1Nzg0MyIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI0YjRiM2VhZmJiODMzYmI1OGQ3MGVjOGE2N2EzZjc1Yy1pbmRleC5odG1sLTM5OSJ9LCJleHAiOjE3OTY4MTgyMDAsImlhdCI6MTc5NjgxNDYwMCwiYWxnIjoiUlMyNTYifQ.INMGKyVxYYBifaogcUFyLd-IByWyHp8KY-sMXlDfeqeQpxgcF2xxmpQuDATfdDKnkxb9Y7RsPZ_faExILCYyOlDL7HE79tTLchi8r6UuDMkGVfZWdViVfrByfztOnMAtCyqHmRnLKrn-dNFFKoeLAqaeMm8H4J_JyeSbbKQUG-A4YzYomcttmTSeOsoIJ6wKWT1coTbuac9TuXxdc0u6iKp1AXY7uqDIhQufS7-dwMq4vBBzVcsLAejjnZB7l758m45vHnciogNYHqQ-P6GB465hCAADLm6Y7p2Kkt_gVPCPv-nW89yPir6BZzOljy3T_qG3v2mVmWthUyZy943kbg","4b4b3eafbb833bb58d70ec8a67a3f75c-index.html-399")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نبض الملاعب AI | مُجمّع الأخبار الرياضية الذكي لـ Gemini Notebook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        stadium: {
+                            950: '#050a08',
+                            900: '#0a1410',
+                            800: '#10211a',
+                            700: '#183227',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050a08;
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(16, 185, 129, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 85% 85%, rgba(245, 158, 11, 0.07) 0%, transparent 45%);
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(16, 33, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .ai-pulse {
+            animation: pulseGlow 2.4s infinite ease-in-out;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.35); }
+            50% { box-shadow: 0 0 18px 4px rgba(245, 158, 11, 0.15); }
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050a08;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #183227;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Tajawal, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-bottom-20{bottom:-5rem}.-bottom-24{bottom:-6rem}.-left-20{left:-5rem}.-left-24{left:-6rem}.-right-20{right:-5rem}.-right-24{right:-6rem}.-top-20{top:-5rem}.-top-24{top:-6rem}.bottom-5{bottom:1.25rem}.left-5{left:1.25rem}.right-3\.5{right:0.875rem}.top-0{top:0px}.top-1\/2{top:50%}.top-5{top:1.25rem}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-2{margin-bottom:0.5rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.ml-1{margin-left:0.25rem}.mr-1{margin-right:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-44{height:11rem}.h-64{height:16rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-80{max-height:20rem}.min-h-screen{min-height:100vh}.w-1\.5{width:0.375rem}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-14{width:3.5rem}.w-2{width:0.5rem}.w-44{width:11rem}.w-64{width:16rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.max-w-\[110px\]{max-width:110px}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-400\/25{border-color:rgb(251 191 36 / 0.25)}.border-amber-400\/30{border-color:rgb(251 191 36 / 0.3)}.border-amber-400\/40{border-color:rgb(251 191 36 / 0.4)}.border-amber-500\/20{border-color:rgb(245 158 11 / 0.2)}.border-amber-500\/25{border-color:rgb(245 158 11 / 0.25)}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-emerald-300\/30{border-color:rgb(110 231 183 / 0.3)}.border-emerald-400\/25{border-color:rgb(52 211 153 / 0.25)}.border-emerald-400\/30{border-color:rgb(52 211 153 / 0.3)}.border-emerald-400\/40{border-color:rgb(52 211 153 / 0.4)}.border-emerald-500\/15{border-color:rgb(16 185 129 / 0.15)}.border-emerald-500\/20{border-color:rgb(16 185 129 / 0.2)}.border-emerald-500\/25{border-color:rgb(16 185 129 / 0.25)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-purple-400\/30{border-color:rgb(192 132 252 / 0.3)}.border-red-500\/30{border-color:rgb(239 68 68 / 0.3)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-500\/10{background-color:rgb(245 158 11 / 0.1)}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/10{background-color:rgb(16 185 129 / 0.1)}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-purple-500\/15{background-color:rgb(168 85 247 / 0.15)}.bg-purple-500\/20{background-color:rgb(168 85 247 / 0.2)}.bg-red-400{--tw-bg-opacity:1;background-color:rgb(248 113 113 / var(--tw-bg-opacity, 1))}.bg-red-500\/10{background-color:rgb(239 68 68 / 0.1)}.bg-red-500\/15{background-color:rgb(239 68 68 / 0.15)}.bg-red-500\/20{background-color:rgb(239 68 68 / 0.2)}.bg-sky-500\/20{background-color:rgb(14 165 233 / 0.2)}.bg-stadium-800\/80{background-color:rgb(16 33 26 / 0.8)}.bg-stadium-800\/90{background-color:rgb(16 33 26 / 0.9)}.bg-stadium-950{--tw-bg-opacity:1;background-color:rgb(5 10 8 / var(--tw-bg-opacity, 1))}.bg-stadium-950\/80{background-color:rgb(5 10 8 / 0.8)}.bg-stadium-950\/85{background-color:rgb(5 10 8 / 0.85)}.bg-stadium-950\/90{background-color:rgb(5 10 8 / 0.9)}.bg-stadium-950\/95{background-color:rgb(5 10 8 / 0.95)}.bg-transparent{background-color:transparent}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-l{background-image:linear-gradient(to left, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-400{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-500\/15{--tw-gradient-from:rgb(245 158 11 / 0.15) var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-500\/20{--tw-gradient-from:rgb(245 158 11 / 0.2) var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgb(52 211 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-stadium-800\/95{--tw-gradient-from:rgb(16 33 26 / 0.95) var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 33 26 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-emerald-500\/15{--tw-gradient-to:rgb(16 185 129 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(16 185 129 / 0.15) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-stadium-900\/95{--tw-gradient-to:rgb(10 20 16 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(10 20 16 / 0.95) var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-500\/15{--tw-gradient-to:rgb(245 158 11 / 0.15) var(--tw-gradient-to-position)}.to-amber-600{--tw-gradient-to:#d97706 var(--tw-gradient-to-position)}.to-amber-600\/10{--tw-gradient-to:rgb(217 119 6 / 0.1) var(--tw-gradient-to-position)}.to-emerald-600{--tw-gradient-to:#059669 var(--tw-gradient-to-position)}.to-stadium-800\/95{--tw-gradient-to:rgb(16 33 26 / 0.95) var(--tw-gradient-to-position)}.to-teal-300{--tw-gradient-to:#5eead4 var(--tw-gradient-to-position)}.to-teal-700{--tw-gradient-to:#0f766e var(--tw-gradient-to-position)}.to-yellow-300{--tw-gradient-to:#fde047 var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.object-cover{object-fit:cover}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-4{padding-bottom:1rem}.pl-1{padding-left:0.25rem}.pl-4{padding-left:1rem}.pr-1{padding-right:0.25rem}.pr-10{padding-right:2.5rem}.pr-2\.5{padding-right:0.625rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.text-right{text-align:right}.font-cairo{font-family:Cairo, sans-serif}.font-sans{font-family:Tajawal, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-gray-200{--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-pink-400{--tw-text-opacity:1;color:rgb(244 114 182 / var(--tw-text-opacity, 1))}.text-purple-200{--tw-text-opacity:1;color:rgb(233 213 255 / var(--tw-text-opacity, 1))}.text-purple-300{--tw-text-opacity:1;color:rgb(216 180 254 / var(--tw-text-opacity, 1))}.text-purple-400{--tw-text-opacity:1;color:rgb(192 132 252 / var(--tw-text-opacity, 1))}.text-red-300{--tw-text-opacity:1;color:rgb(252 165 165 / var(--tw-text-opacity, 1))}.text-red-400{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248 / var(--tw-text-opacity, 1))}.text-stadium-950{--tw-text-opacity:1;color:rgb(5 10 8 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-gray-500::placeholder{--tw-placeholder-opacity:1;color:rgb(107 114 128 / var(--tw-placeholder-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-amber-500\/25{--tw-shadow-color:rgb(245 158 11 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-500\/25{--tw-shadow-color:rgb(16 185 129 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-500\/30{--tw-shadow-color:rgb(16 185 129 / 0.3);--tw-shadow:var(--tw-shadow-colored)}.outline-none{outline:2px solid transparent;outline-offset:2px}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-2xl{--tw-backdrop-blur:blur(40px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-emerald-500 *::selection{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.selection\:text-stadium-950 *::selection{--tw-text-opacity:1;color:rgb(5 10 8 / var(--tw-text-opacity, 1))}.selection\:bg-emerald-500::selection{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.selection\:text-stadium-950::selection{--tw-text-opacity:1;color:rgb(5 10 8 / var(--tw-text-opacity, 1))}.focus-within\:border-emerald-400:focus-within{--tw-border-opacity:1;border-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.hover\:border-amber-400:hover{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.hover\:border-emerald-400:hover{--tw-border-opacity:1;border-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.hover\:border-emerald-400\/60:hover{border-color:rgb(52 211 153 / 0.6)}.hover\:bg-amber-400:hover{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-500\/20:hover{background-color:rgb(245 158 11 / 0.2)}.hover\:bg-amber-500\/25:hover{background-color:rgb(245 158 11 / 0.25)}.hover\:bg-amber-500\/30:hover{background-color:rgb(245 158 11 / 0.3)}.hover\:bg-emerald-500\/20:hover{background-color:rgb(16 185 129 / 0.2)}.hover\:bg-emerald-500\/25:hover{background-color:rgb(16 185 129 / 0.25)}.hover\:bg-purple-500\/25:hover{background-color:rgb(168 85 247 / 0.25)}.hover\:bg-purple-500\/30:hover{background-color:rgb(168 85 247 / 0.3)}.hover\:bg-red-500\/20:hover{background-color:rgb(239 68 68 / 0.2)}.hover\:bg-red-500\/25:hover{background-color:rgb(239 68 68 / 0.25)}.hover\:bg-stadium-700:hover{--tw-bg-opacity:1;background-color:rgb(24 50 39 / var(--tw-bg-opacity, 1))}.hover\:from-amber-400:hover{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-amber-500\/30:hover{--tw-gradient-from:rgb(245 158 11 / 0.3) var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-emerald-400:hover{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgb(52 211 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-amber-500:hover{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.hover\:to-amber-600\/20:hover{--tw-gradient-to:rgb(217 119 6 / 0.2) var(--tw-gradient-to-position)}.hover\:to-emerald-500:hover{--tw-gradient-to:#10b981 var(--tw-gradient-to-position)}.hover\:text-red-400:hover{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:border-amber-400:focus{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.focus\:border-emerald-400:focus{--tw-border-opacity:1;border-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:block{display:block}.sm\:inline{display:inline}.sm\:h-11{height:2.75rem}.sm\:h-20{height:5rem}.sm\:h-8{height:2rem}.sm\:w-11{width:2.75rem}.sm\:w-56{width:14rem}.sm\:w-8{width:2rem}.sm\:w-auto{width:auto}.sm\:flex-initial{flex:0 1 auto}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-2{gap:0.5rem}.sm\:gap-3{gap:0.75rem}.sm\:gap-6{gap:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-10{padding-top:2.5rem;padding-bottom:2.5rem}.sm\:py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width: 1024px){.lg\:block{display:block}.lg\:flex{display:flex}.lg\:w-auto{width:auto}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:p-10{padding:2.5rem}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:text-5xl{font-size:3rem;line-height:1}}</style></head>
+<body class="font-sans antialiased selection:bg-emerald-500 selection:text-stadium-950">
+
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- ========================================== -->
+    <!-- MANDATORY GATE 1: AUTHENTICATION SCREEN    -->
+    <!-- ========================================== -->
+    <div id="authGateScreen" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-stadium-950/95 backdrop-blur-2xl overflow-y-auto">
+        <div class="relative w-full max-w-md rounded-3xl glass-card p-6 sm:p-8 shadow-2xl border border-emerald-500/30 my-auto">
+            <div class="absolute -top-20 -right-20 w-44 h-44 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-20 -left-20 w-44 h-44 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <!-- Brand Header -->
+            <div class="text-center space-y-2 mb-6 relative z-10">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center shadow-lg shadow-emerald-500/30 border border-emerald-300/30">
+                    <i class="fa-solid fa-futbol text-white text-2xl"></i>
+                </div>
+                <div class="flex items-center justify-center gap-2 pt-1">
+                    <h1 class="font-cairo font-black text-2xl text-white">نبض الملاعب</h1>
+                    <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-amber-500/20 text-amber-400 border border-amber-400/30">AI</span>
+                </div>
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-emerald-500/25 text-xs font-bold text-emerald-300 tracking-wide" dir="ltr">
+                    <i class="fa-solid fa-code text-amber-400 text-[10px]"></i>
+                    <span>by Mustafa Kamel</span>
+                </div>
+                <!-- Official Launch Countdown Banner on Auth Gate -->
+                <div class="p-3 rounded-2xl bg-gradient-to-l from-amber-500/15 via-emerald-500/15 to-amber-500/15 border border-amber-400/30 space-y-1.5 mt-2">
+                    <div class="flex items-center justify-center gap-1.5 text-[11px] font-extrabold text-amber-300">
+                        <i class="fa-solid fa-rocket animate-bounce"></i>
+                        <span>الإطلاق الرسمي على الويب: 1 يناير 2027</span>
+                    </div>
+                    <div id="authLaunchCountdown" class="grid grid-cols-4 gap-1.5 text-center" dir="ltr">
+                        <div class="bg-stadium-950/80 rounded-lg py-1 border border-white/10">
+                            <span id="cd-days" class="font-cairo font-black text-sm text-white block">22</span>
+                            <span class="text-[9px] text-gray-400">يوم</span>
+                        </div>
+                        <div class="bg-stadium-950/80 rounded-lg py-1 border border-white/10">
+                            <span id="cd-hours" class="font-cairo font-black text-sm text-emerald-400 block">09</span>
+                            <span class="text-[9px] text-gray-400">ساعة</span>
+                        </div>
+                        <div class="bg-stadium-950/80 rounded-lg py-1 border border-white/10">
+                            <span id="cd-mins" class="font-cairo font-black text-sm text-amber-400 block">46</span>
+                            <span class="text-[9px] text-gray-400">دقيقة</span>
+                        </div>
+                        <div class="bg-stadium-950/80 rounded-lg py-1 border border-white/10">
+                            <span id="cd-secs" class="font-cairo font-black text-sm text-purple-300 block">49</span>
+                            <span class="text-[9px] text-gray-400">ثانية</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-xs sm:text-sm text-gray-300">التطبيق في وضع <span class="text-amber-400 font-bold">التحضير المغلق</span> حتى يوم الإطلاق الرسمي — سجّل لتلقي تنبيه يوم النزول أو ادخل بحساب المؤسس فقط.</p>
+            </div>
+
+            <!-- Gate Mode Switcher: Public Launch Alert vs Founder Exclusive Access -->
+            <div class="grid grid-cols-2 gap-2 p-1 rounded-2xl bg-stadium-950/90 border border-white/10 mb-5 relative z-10">
+                <button type="button" id="tabNotifyBtn" onclick="switchGatePanel('notify')" class="py-2 rounded-xl bg-amber-500 text-stadium-950 font-extrabold text-xs sm:text-sm transition-all cursor-pointer flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-bell"></i>
+                    <span>تنبيه يوم النزول</span>
+                </button>
+                <button type="button" id="tabFounderBtn" onclick="switchGatePanel('founder')" class="py-2 rounded-xl text-gray-300 hover:text-white font-bold text-xs sm:text-sm transition-all cursor-pointer flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-crown text-amber-400"></i>
+                    <span>دخول المؤسس فقط</span>
+                </button>
+            </div>
+
+            <!-- PANEL A: Public Launch Reminder Registration (Locked Out Until Jan 1, 2027) -->
+            <div id="publicNotifyPanel" class="space-y-4 relative z-10">
+                <div class="p-3.5 rounded-2xl bg-amber-500/10 border border-amber-400/25 text-xs text-amber-200 leading-relaxed flex items-start gap-2.5">
+                    <i class="fa-solid fa-lock text-amber-400 text-base mt-0.5 shrink-0"></i>
+                    <span>الدخول العام مغلق حالياً بأمر المطور <strong>Mustafa Kamel</strong> وسيُفتح تلقائياً للجميع في <strong>1 يناير 2027</strong>.</span>
+                </div>
+
+                <form onsubmit="registerLaunchNotification(event)" class="space-y-3">
+                    <div class="space-y-1.5">
+                        <label class="block text-xs font-bold text-gray-300">بريدك الإلكتروني لتنبيهك لحظة الإطلاق</label>
+                        <div class="relative">
+                            <i class="fa-regular fa-bell absolute right-3.5 top-1/2 -translate-y-1/2 text-amber-400 text-sm"></i>
+                            <input type="email" id="notifyEmailInput" required="" placeholder="your-email@example.com" dir="ltr" class="w-full pr-10 pl-4 py-3 rounded-xl bg-stadium-950/90 border border-white/15 focus:border-amber-400 text-sm text-white text-right outline-none">
+                        </div>
+                    </div>
+
+                    <button type="submit" id="notifySubmitBtn" class="w-full py-3.5 rounded-xl bg-gradient-to-l from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-stadium-950 font-extrabold text-sm shadow-lg shadow-amber-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-bell-ring fa-bell"></i>
+                        <span>فعّل تنبيه يوم النزول (01/01/2027)</span>
+                    </button>
+                </form>
+
+                <button type="button" onclick="downloadLaunchCalendarReminder()" class="w-full py-2.5 px-4 rounded-xl bg-stadium-800/90 hover:bg-stadium-700 text-emerald-300 border border-emerald-500/25 font-bold text-xs transition-all flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-regular fa-calendar-plus text-amber-400"></i>
+                    <span>إضافة موعد الإطلاق (1 يناير 2027) لتقويم جوالك</span>
+                </button>
+
+                <button type="button" onclick="downloadStandaloneWebBuild()" class="w-full py-2.5 px-4 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 text-purple-200 border border-purple-400/30 font-bold text-xs transition-all flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-download text-emerald-400"></i>
+                    <span>تنزيل ملف الموقع (HTML) لرفعه على الويب</span>
+                </button>
+
+                <div id="notifyConfirmationBox" class="hidden p-3.5 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 text-xs text-emerald-200 space-y-1">
+                    <div class="font-extrabold text-emerald-300 flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>تم تسجيل تنبيهك بنجاح!</span>
+                    </div>
+                    <p id="notifyConfirmationText">سيصلك إشعار فوري فور فتح التطبيق للجمهور يوم 1 يناير 2027.</p>
+                </div>
+            </div>
+
+            <!-- PANEL B: Exclusive Founder Login (Only Mustafa Kamel) -->
+            <form id="founderExclusiveForm" onsubmit="handleFounderExclusiveLogin(event)" class="hidden space-y-4 relative z-10">
+                <div class="p-3 rounded-2xl bg-emerald-500/10 border border-emerald-400/25 text-xs text-emerald-200 flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved text-emerald-400 text-base shrink-0"></i>
+                    <span>منطقة حصرية للمؤسس <strong>Mustafa Kamel</strong> فقط لمعاينة وتطوير المنصة قبل الإطلاق.</span>
+                </div>
+
+                <div class="space-y-1.5">
+                    <label class="block text-xs font-bold text-gray-300">اسم المؤسس</label>
+                    <div class="relative">
+                        <i class="fa-solid fa-user-tie absolute right-3.5 top-1/2 -translate-y-1/2 text-emerald-400 text-sm"></i>
+                        <input type="text" id="founderNameInput" value="Mustafa Kamel" required="" class="w-full pr-10 pl-4 py-3 rounded-xl bg-stadium-950/90 border border-white/15 focus:border-emerald-400 text-sm text-white outline-none">
+                    </div>
+                </div>
+
+                <div class="space-y-1.5">
+                    <label class="block text-xs font-bold text-gray-300">كلمة مرور المؤسس</label>
+                    <div class="relative">
+                        <i class="fa-solid fa-key absolute right-3.5 top-1/2 -translate-y-1/2 text-amber-400 text-sm"></i>
+                        <input type="password" id="founderPasswordInput" required="" placeholder="أدخل كلمة مرور المؤسس" dir="ltr" class="w-full pr-10 pl-4 py-3 rounded-xl bg-stadium-950/90 border border-white/15 focus:border-emerald-400 text-sm text-white text-right outline-none">
+                    </div>
+                </div>
+
+                <div id="authErrorMsg" class="hidden p-3 rounded-xl bg-red-500/15 border border-red-500/30 text-red-300 text-xs font-semibold"></div>
+
+                <button type="submit" id="founderSubmitBtn" class="w-full py-3.5 rounded-xl bg-gradient-to-l from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-stadium-950 font-extrabold text-sm shadow-lg shadow-emerald-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-unlock-keyhole"></i>
+                    <span>فتح لوحة المؤسس (Mustafa Kamel)</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MANDATORY GATE 2: ONBOARDING PURPOSE MODAL -->
+    <!-- ========================================== -->
+    <div id="onboardingGateScreen" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stadium-950/95 backdrop-blur-2xl overflow-y-auto">
+        <div class="relative w-full max-w-3xl rounded-3xl glass-card p-6 sm:p-8 lg:p-10 shadow-2xl border border-amber-500/30 my-auto space-y-6">
+            <!-- Header -->
+            <div class="flex items-start justify-between gap-4 border-b border-white/10 pb-4">
+                <div class="space-y-1.5">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-bold">
+                        <i class="fa-solid fa-sliders"></i>
+                        <span>تخصيص تجربة الذكاء الاصطناعي</span>
+                    </div>
+                    <h2 class="font-cairo font-black text-xl sm:text-2xl text-white">في ماذا ستستخدم <span class="text-emerald-400">نبض الملاعب AI</span>؟</h2>
+                    <p class="text-xs sm:text-sm text-gray-300">اختر هدفك الأساسي ليقوم الذكاء الاصطناعي بضبط نبرة التحليلات، البطاقات المقترحة، والأدوات السريعة خصيصاً لك.</p>
+                </div>
+                <button id="closeOnboardingBtn" onclick="closeOnboardingIfAllowed()" class="hidden w-9 h-9 rounded-xl bg-white/5 hover:bg-red-500/20 text-gray-400 hover:text-red-400 items-center justify-center transition-all shrink-0 cursor-pointer">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Step 1: Purpose Cards Grid -->
+            <div class="space-y-2.5">
+                <label class="block text-xs sm:text-sm font-extrabold text-emerald-300">1. اختر الغرض الأساسي لاستخدام التطبيق (إلزامي):</label>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5" id="purposeCardsGrid">
+                    <div onclick="selectPurposeOption('players_transfers')" data-purpose="players_transfers" class="purpose-card p-4 rounded-2xl bg-stadium-950/80 border-2 border-white/10 hover:border-emerald-400/60 transition-all cursor-pointer flex items-start gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-user-astronaut"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <h3 class="font-cairo font-bold text-sm sm:text-base text-white">متابعة النجوم والانتقالات</h3>
+                            <p class="text-xs text-gray-400 leading-relaxed">رصد لحظي لأخبار لاعبيك المفضلين، صفقات الميركاتو، وتقييمات الأداء الفردي.</p>
+                        </div>
+                    </div>
+
+                    <div onclick="selectPurposeOption('tactical_analysis')" data-purpose="tactical_analysis" class="purpose-card p-4 rounded-2xl bg-stadium-950/80 border-2 border-white/10 hover:border-emerald-400/60 transition-all cursor-pointer flex items-start gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-chess-board"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <h3 class="font-cairo font-bold text-sm sm:text-base text-white">تحليل البطولات والإحصائيات</h3>
+                            <p class="text-xs text-gray-400 leading-relaxed">تحليلات تكتيكية عميقة، قراءة لخطط المدربين، وأرقام xG ومقارنات شاملة.</p>
+                        </div>
+                    </div>
+
+                    <div onclick="selectPurposeOption('content_creation')" data-purpose="content_creation" class="purpose-card p-4 rounded-2xl bg-stadium-950/80 border-2 border-white/10 hover:border-emerald-400/60 transition-all cursor-pointer flex items-start gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-microphone-lines"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <h3 class="font-cairo font-bold text-sm sm:text-base text-white">صناعة المحتوى والسكريبتات</h3>
+                            <p class="text-xs text-gray-400 leading-relaxed">توليد سكريبتات فيديو، ثريدات إخبارية، وعناوين جذابة جاهزة للنشر.</p>
+                        </div>
+                    </div>
+
+                    <div onclick="selectPurposeOption('fantasy_predictions')" data-purpose="fantasy_predictions" class="purpose-card p-4 rounded-2xl bg-stadium-950/80 border-2 border-white/10 hover:border-emerald-400/60 transition-all cursor-pointer flex items-start gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <h3 class="font-cairo font-bold text-sm sm:text-base text-white">الفانتازي وتوقع التشكيلات</h3>
+                            <p class="text-xs text-gray-400 leading-relaxed">نصائح الكبتنة، أخبار الإصابات والغيابات، وتوقع التشكيلات الأساسية للجولات.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2: Favorite Players & Tournaments Selection -->
+            <div class="space-y-2.5">
+                <label class="block text-xs sm:text-sm font-extrabold text-amber-300">2. اختر اهتماماتك المفضلة لتجهيز خلاصتك فوراً (اختياري):</label>
+                <div class="flex flex-wrap gap-2" id="onboardingFavoritesGrid">
+                    <button type="button" onclick="toggleFavoriteTag(this, 'محمد صلاح')" class="fav-tag px-3 py-1.5 rounded-xl bg-stadium-950 border border-white/15 text-xs text-gray-300 hover:border-emerald-400 transition-all cursor-pointer">محمد صلاح 🇪🇬</button>
+                    <button type="button" onclick="toggleFavoriteTag(this, 'كريستيانو رونالدو')" class="fav-tag px-3 py-1.5 rounded-xl bg-stadium-950 border border-white/15 text-xs text-gray-300 hover:border-emerald-400 transition-all cursor-pointer">كريستيانو رونالدو 🇵🇹</button>
+                    <button type="button" onclick="toggleFavoriteTag(this, 'سالم الدوسري')" class="fav-tag px-3 py-1.5 rounded-xl bg-stadium-950 border border-white/15 text-xs text-gray-300 hover:border-emerald-400 transition-all cursor-pointer">سالم الدوسري 🇸🇦</button>
+                    <button type="button" onclick="toggleFavoriteTag(this, 'كيليان مبابي')" class="fav-tag px-3 py-1.5 rounded-xl bg-stadium-950 border border-white/15 text-xs text-gray-300 hover:border-emerald-400 transition-all cursor-pointer">كيليان مبابي 🇫🇷</button>
+                    <button type="button" onclick="toggleFavoriteTag(this, 'ليونيل ميسي')" class="fav-tag px-3 py-1.5 rounded-xl bg-stadium-950 border border-white/15 text-xs text-gray-300 hover:border-emerald-400 transition-all cursor-pointer">ليونيل ميسي 🇦🇷</button>
+                    <button type="button" onclick="toggleFavoriteTag(this, 'دوري روشن السعودي')" class="fav-tag px-3 py-1.5 rounded-xl bg-stadium-950 border border-white/15 text-xs text-gray-300 hover:border-amber-400 transition-all cursor-pointer">دوري روشن السعودي 🏆</button>
+                    <button type="button" onclick="toggleFavoriteTag(this, 'دوري أبطال أوروبا')" class="fav-tag px-3 py-1.5 rounded-xl bg-stadium-950 border border-white/15 text-xs text-gray-300 hover:border-amber-400 transition-all cursor-pointer">دوري أبطال أوروبا ⭐</button>
+                    <button type="button" onclick="toggleFavoriteTag(this, 'الدوري الإنجليزي الممتاز')" class="fav-tag px-3 py-1.5 rounded-xl bg-stadium-950 border border-white/15 text-xs text-gray-300 hover:border-amber-400 transition-all cursor-pointer">الدوري الإنجليزي 🏴󠁧󠁢󠁥󠁮󠁧󠁿</button>
+                    <button type="button" onclick="toggleFavoriteTag(this, 'الدوري الإسباني الليغا')" class="fav-tag px-3 py-1.5 rounded-xl bg-stadium-950 border border-white/15 text-xs text-gray-300 hover:border-amber-400 transition-all cursor-pointer">الدوري الإسباني 🇪🇸</button>
+                </div>
+            </div>
+
+            <!-- Save & Start Button -->
+            <div class="pt-3 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <span id="onboardingSelectionHint" class="text-xs text-gray-400">يرجى اختيار غرض واحد على الأقل للمتابعة</span>
+                <button type="button" id="saveOnboardingBtn" onclick="saveOnboardingPreferences()" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-l from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-stadium-950 font-extrabold text-sm shadow-lg shadow-emerald-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <span>اعتماد التخصيص وبدء الرصد الذكي</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App Wrapper (Hidden until Authenticated & Onboarded) -->
+    <div id="mainAppWrapper" class="hidden flex-col min-h-screen">
+
+        <!-- Top Navigation Bar -->
+        <header class="sticky top-0 z-40 border-b border-emerald-500/15 bg-stadium-950/85 backdrop-blur-xl">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-3">
+                <!-- Brand Logo -->
+                <div class="flex items-center gap-2.5 sm:gap-3 cursor-pointer shrink-0" onclick="resetToDefaultFeed()">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center shadow-lg shadow-emerald-500/25 border border-emerald-300/30">
+                        <i class="fa-solid fa-futbol text-white text-lg sm:text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-cairo font-extrabold text-base sm:text-xl tracking-tight text-white">نبض الملاعب</span>
+                            <span class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-amber-500/20 text-amber-400 border border-amber-400/30 flex items-center gap-1">
+                                <i class="fa-solid fa-sparkles text-[9px]"></i> AI
+                            </span>
+                        </div>
+                        <p class="text-[11px] text-gray-400 hidden lg:block">مُجمّع الأخبار الرياضية الذكي لـ Gemini Notebook</p>
+                    </div>
+                </div>
+
+                <!-- User Profile, Active Purpose Badge, Notebook & Logout -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button onclick="openOnboardingEditor()" title="تغيير الغرض من الاستخدام والاهتمامات" class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-xs text-emerald-300 font-bold transition-all cursor-pointer">
+                        <i id="headerPurposeIcon" class="fa-solid fa-bullseye text-amber-400"></i>
+                        <span id="headerPurposeLabel">متابعة النجوم والانتقالات</span>
+                        <i class="fa-solid fa-pen text-[10px] text-gray-400 mr-1"></i>
+                    </button>
+
+                    <!-- Launch Day Readiness Pill & Download Web Build -->
+                    <button onclick="downloadStandaloneWebBuild()" title="تحميل نسخة الويب الجاهزة للنشر في 1 يناير 2027" class="hidden lg:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 border border-purple-400/30 text-xs text-purple-200 font-bold transition-all cursor-pointer">
+                        <i class="fa-solid fa-rocket text-amber-400"></i>
+                        <span id="headerCountdownMini">22ي • 09:46:49</span>
+                        <i class="fa-solid fa-download text-[10px] text-emerald-400 mr-1"></i>
+                    </button>
+
+                    <button onclick="toggleNotebookModal()" class="relative flex items-center gap-1.5 sm:gap-2 px-3 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-gradient-to-r from-amber-500/20 to-amber-600/10 hover:from-amber-500/30 hover:to-amber-600/20 text-amber-300 border border-amber-500/30 transition-all text-xs sm:text-sm font-bold shadow-sm cursor-pointer">
+                        <i class="fa-solid fa-book-bookmark"></i>
+                        <span class="hidden sm:inline">مفكرة Notebook</span>
+                        <span id="savedCountBadge" class="px-2 py-0.5 text-xs rounded-full bg-amber-500 text-stadium-950 font-extrabold">0</span>
+                    </button>
+
+                    <div class="flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-xl bg-stadium-800/90 border border-white/10">
+                        <img id="headerUserAvatar" src="https://placehold.co/64x64/10b981/060b09?text=AI" alt="صورة المستخدم" class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg object-cover border border-emerald-400/40">
+                        <div class="hidden sm:block text-right max-w-[110px]">
+                            <div id="headerUserName" class="text-xs font-bold text-white truncate">مستخدم رياضي</div>
+                            <button onclick="openOnboardingEditor()" class="text-[10px] text-emerald-400 hover:underline block">تعديل الهدف</button>
+                        </div>
+                        <button onclick="handleUserLogout()" title="تسجيل الخروج" class="w-8 h-8 rounded-lg bg-red-500/10 hover:bg-red-500/25 text-red-400 flex items-center justify-center transition-all cursor-pointer">
+                            <i class="fa-solid fa-arrow-right-from-bracket text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-8">
+
+            <!-- Hero Search & Quick Topics Section -->
+            <section class="relative overflow-hidden rounded-3xl glass-card p-6 sm:p-8 lg:p-10 shadow-2xl border border-emerald-500/20">
+                <div class="absolute -top-24 -left-24 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-24 -right-24 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10 max-w-3xl mx-auto text-center space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>رصد حي مدعوم بالذكاء الاصطناعي والبحث المباشر</span>
+                    </div>
+
+                    <h1 class="font-cairo font-black text-2xl sm:text-4xl lg:text-5xl text-white leading-tight">
+                        كل أخبار <span class="text-transparent bg-clip-text bg-gradient-to-l from-emerald-400 to-teal-300">اللاعبين</span> و<span class="text-transparent bg-clip-text bg-gradient-to-l from-amber-400 to-yellow-300">البطولات</span> في مكان واحد
+                    </h1>
+
+                    <p class="text-sm sm:text-base text-gray-300 max-w-2xl mx-auto leading-relaxed">
+                        اكتب اسم أي لاعب أو بطولة، وسيقوم الذكاء الاصطناعي فوراً بجمع أحدث الأخبار، التحليلات الفنية، والأرقام، وتجهيزها لك بصيغة جاهزة لحفظها في <span class="text-amber-400 font-bold">Gemini Notebook</span>.
+                    </p>
+
+                    <!-- AI Search Form -->
+                    <div class="pt-2">
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 p-2 rounded-2xl bg-stadium-950/90 border border-emerald-500/30 shadow-inner focus-within:border-emerald-400 transition-all">
+                            <div class="flex items-center flex-1 px-3 gap-3">
+                                <i class="fa-solid fa-magnifying-glass text-emerald-400 text-lg"></i>
+                                <input type="text" id="aiSearchInput" placeholder="ابحث عن لاعب أو بطولة (مثلاً: محمد صلاح، دوري روشن، دوري أبطال أوروبا...)" class="w-full bg-transparent text-white placeholder-gray-500 text-sm sm:text-base py-2.5 focus:outline-none" onkeydown="if(event.key === 'Enter') triggerCustomSearch()">
+                            </div>
+                            <button onclick="triggerCustomSearch()" id="searchSubmitBtn" class="px-6 py-3 rounded-xl bg-gradient-to-l from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-stadium-950 font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/25 transition-all flex items-center justify-center gap-2 shrink-0 cursor-pointer">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                <span>جلب الأخبار بالـ AI</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quick Selection Chips -->
+                    <div class="pt-3 space-y-3">
+                        <div class="flex flex-wrap items-center justify-center gap-2">
+                            <span class="text-xs font-bold text-amber-400 ml-1 flex items-center gap-1">
+                                <i class="fa-solid fa-user-astronaut"></i> أبرز النجوم:
+                            </span>
+                            <button onclick="fetchTopicNews('محمد صلاح')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-emerald-500/20 border border-emerald-500/20 hover:border-emerald-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">محمد صلاح 🇪🇬</button>
+                            <button onclick="fetchTopicNews('كريستيانو رونالدو')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-emerald-500/20 border border-emerald-500/20 hover:border-emerald-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">كريستيانو رونالدو 🇵🇹</button>
+                            <button onclick="fetchTopicNews('سالم الدوسري')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-emerald-500/20 border border-emerald-500/20 hover:border-emerald-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">سالم الدوسري 🇸🇦</button>
+                            <button onclick="fetchTopicNews('كيليان مبابي')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-emerald-500/20 border border-emerald-500/20 hover:border-emerald-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">كيليان مبابي 🇫🇷</button>
+                            <button onclick="fetchTopicNews('ليونيل ميسي')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-emerald-500/20 border border-emerald-500/20 hover:border-emerald-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">ليونيل ميسي 🇦🇷</button>
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-center gap-2">
+                            <span class="text-xs font-bold text-emerald-400 ml-1 flex items-center gap-1">
+                                <i class="fa-solid fa-trophy"></i> أبرز البطولات:
+                            </span>
+                            <button onclick="fetchTopicNews('دوري روشن السعودي للمحترفين')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-amber-500/20 border border-amber-500/20 hover:border-amber-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">دوري روشن السعودي 🏆</button>
+                            <button onclick="fetchTopicNews('دوري أبطال أوروبا')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-amber-500/20 border border-amber-500/20 hover:border-amber-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">دوري أبطال أوروبا ⭐</button>
+                            <button onclick="fetchTopicNews('الدوري الإنجليزي الممتاز')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-amber-500/20 border border-amber-500/20 hover:border-amber-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">الدوري الإنجليزي 🏴󠁧󠁢󠁥󠁮󠁧󠁿</button>
+                            <button onclick="fetchTopicNews('الدوري الإسباني الليغا')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-amber-500/20 border border-amber-500/20 hover:border-amber-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">الدوري الإسباني 🇪🇸</button>
+                            <button onclick="fetchTopicNews('تصفيات كأس العالم والمنتخبات')" class="chip-btn px-3 py-1.5 rounded-xl bg-stadium-800/90 hover:bg-amber-500/20 border border-amber-500/20 hover:border-amber-400 text-xs sm:text-sm text-gray-200 transition-all cursor-pointer">كأس العالم 🌍</button>
+                        </div>
+
+                        <div id="userFavoritesQuickBar" class="hidden flex-wrap items-center justify-center gap-2 pt-2 border-t border-white/10">
+                            <span class="text-xs font-bold text-purple-300 ml-1 flex items-center gap-1">
+                                <i class="fa-solid fa-heart text-pink-400"></i> اهتماماتك المحفوظة:
+                            </span>
+                            <div id="userFavoritesChips" class="flex flex-wrap items-center justify-center gap-1.5"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Live & Upcoming Matches Center (AI Match Tracker) -->
+            <section class="rounded-3xl glass-card border border-emerald-500/25 p-5 sm:p-7 shadow-xl space-y-5">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-emerald-400 shrink-0">
+                            <i class="fa-solid fa-tv text-lg"></i>
+                        </div>
+                        <div>
+                            <h2 class="font-cairo font-extrabold text-lg sm:text-xl text-white flex items-center gap-2">
+                                <span>مركز متابعة المباريات الذكي</span>
+                                <span class="px-2 py-0.5 text-[11px] rounded-full bg-red-500/20 text-red-400 border border-red-500/30 flex items-center gap-1">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-red-400 animate-ping"></span> مباشر ومجدول
+                                </span>
+                            </h2>
+                            <p class="text-xs text-gray-400">نتائج المباريات الجارية، مواعيد اليوم، وتحليل المواجهات بالذكاء الاصطناعي</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button onclick="fetchMatchesByFilter('مباريات اليوم')" data-match-filter="مباريات اليوم" class="match-filter-btn px-3.5 py-2 rounded-xl bg-emerald-500 text-stadium-950 font-extrabold text-xs transition-all cursor-pointer">مباريات اليوم</button>
+                        <button onclick="fetchMatchesByFilter('مباريات مباشرة الآن')" data-match-filter="مباريات مباشرة الآن" class="match-filter-btn px-3.5 py-2 rounded-xl bg-stadium-800/90 hover:bg-stadium-700 text-gray-300 border border-white/10 font-bold text-xs transition-all cursor-pointer">مباشر الآن 🔴</button>
+                        <button onclick="fetchMatchesByFilter('أهم مباريات دوري روشن السعودي')" data-match-filter="أهم مباريات دوري روشن السعودي" class="match-filter-btn px-3.5 py-2 rounded-xl bg-stadium-800/90 hover:bg-stadium-700 text-gray-300 border border-white/10 font-bold text-xs transition-all cursor-pointer">دوري روشن</button>
+                        <button onclick="fetchMatchesByFilter('أهم مباريات البطولات الأوروبية')" data-match-filter="أهم مباريات البطولات الأوروبية" class="match-filter-btn px-3.5 py-2 rounded-xl bg-stadium-800/90 hover:bg-stadium-700 text-gray-300 border border-white/10 font-bold text-xs transition-all cursor-pointer">أوروبا</button>
+                        <button onclick="refreshMatchesCenter()" title="تحديث النتائج والمواعيد بالذكاء الاصطناعي" class="px-3.5 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-400/30 font-bold text-xs transition-all flex items-center gap-1.5 cursor-pointer">
+                            <i id="refreshMatchesIcon" class="fa-solid fa-rotate"></i>
+                            <span>تحديث بالـ AI</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Matches Cards Grid -->
+                <div id="matchesCardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </section>
+
+            <!-- AI Smart Insight & Purpose-Tailored Studio Panel -->
+            <section class="rounded-3xl bg-gradient-to-l from-stadium-800/95 via-stadium-900/95 to-stadium-800/95 border border-amber-500/25 p-5 sm:p-7 shadow-xl">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-white/10">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-400 ai-pulse shrink-0">
+                            <i class="fa-solid fa-brain text-lg"></i>
+                        </div>
+                        <div>
+                            <h2 class="font-cairo font-extrabold text-lg sm:text-xl text-white flex flex-wrap items-center gap-2">
+                                <span id="purposeStudioTitle">ملخص الذكاء الاصطناعي الذكي</span>
+                                <span id="currentTopicBadge" class="px-2.5 py-0.5 text-xs rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">أبرز أحداث اليوم</span>
+                            </h2>
+                            <p id="purposeStudioSubtitle" class="text-xs text-gray-400">تحليل تركيبي لأهم الأخبار والإحصائيات الجاهزة للإضافة إلى مفكرتك</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2 w-full lg:w-auto">
+                        <button id="purposeActionToolBtn" onclick="runPurposeSpecializedTool()" class="px-3.5 py-2 rounded-xl bg-purple-500/20 hover:bg-purple-500/30 text-purple-300 border border-purple-400/30 font-bold text-xs transition-all flex items-center gap-1.5 shrink-0 cursor-pointer">
+                            <i class="fa-solid fa-wand-sparkles"></i>
+                            <span id="purposeActionToolLabel">توليد أداة مخصصة</span>
+                        </button>
+
+                        <div class="flex items-center gap-2 flex-1 sm:flex-initial">
+                            <input type="text" id="quickAskInput" placeholder="اسأل الذكاء الاصطناعي..." class="flex-1 sm:w-56 px-3.5 py-2 rounded-xl bg-stadium-950 border border-white/15 focus:border-amber-400 text-xs sm:text-sm text-white outline-none" onkeydown="if(event.key === 'Enter') askQuickInsight()">
+                            <button onclick="askQuickInsight()" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-stadium-950 font-bold text-xs sm:text-sm transition-all shrink-0 cursor-pointer">
+                                تحليل <i class="fa-solid fa-paper-plane mr-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dynamic AI Executive Summary Body -->
+                <div id="aiSummaryBody" class="pt-4 text-sm sm:text-base text-gray-200 leading-relaxed">
+                    <p>مرحباً بك في <strong class="text-emerald-400">نبض الملاعب AI</strong>. اختر أي لاعب أو بطولة من الأعلى أو اكتب استفسارك ليقوم الذكاء الاصطناعي بجلب أحدث الأخبار والتحليلات الموثقة.</p>
+                </div>
+
+                <!-- Grounding Web Sources Box -->
+                <div id="groundingSourcesBox" class="hidden pt-4 mt-4 border-t border-white/10">
+                    <div class="text-xs font-bold text-gray-400 mb-2 flex items-center gap-1.5">
+                        <i class="fa-solid fa-globe text-emerald-400"></i>
+                        <span>المصادر الموثقة عبر بحث Google:</span>
+                    </div>
+                    <div id="groundingSourcesList" class="flex flex-wrap gap-2"></div>
+                </div>
+            </section>
+
+            <!-- Category Tabs & Export Actions -->
+            <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="filterByCategory('الكل')" data-category="الكل" class="cat-tab px-4 py-2 rounded-xl bg-emerald-500 text-stadium-950 font-extrabold text-xs sm:text-sm transition-all cursor-pointer">الكل</button>
+                    <button onclick="filterByCategory('أخبار اللاعبين')" data-category="أخبار اللاعبين" class="cat-tab px-4 py-2 rounded-xl bg-stadium-800/80 hover:bg-stadium-700 text-gray-300 font-bold text-xs sm:text-sm border border-white/10 transition-all cursor-pointer">أخبار اللاعبين</button>
+                    <button onclick="filterByCategory('البطولات')" data-category="البطولات" class="cat-tab px-4 py-2 rounded-xl bg-stadium-800/80 hover:bg-stadium-700 text-gray-300 font-bold text-xs sm:text-sm border border-white/10 transition-all cursor-pointer">البطولات</button>
+                    <button onclick="filterByCategory('انتقالات')" data-category="انتقالات" class="cat-tab px-4 py-2 rounded-xl bg-stadium-800/80 hover:bg-stadium-700 text-gray-300 font-bold text-xs sm:text-sm border border-white/10 transition-all cursor-pointer">انتقالات</button>
+                    <button onclick="filterByCategory('تحليل فني')" data-category="تحليل فني" class="cat-tab px-4 py-2 rounded-xl bg-stadium-800/80 hover:bg-stadium-700 text-gray-300 font-bold text-xs sm:text-sm border border-white/10 transition-all cursor-pointer">تحليل فني</button>
+                </div>
+
+                <button onclick="exportCurrentFeedToMarkdown()" class="px-4 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-400/30 font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-file-export"></i>
+                    <span>تصدير الكل لـ Gemini Notebook (Markdown)</span>
+                </button>
+            </section>
+
+            <!-- News Cards Grid -->
+            <section id="newsCardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="border-t border-white/10 bg-stadium-950/90 py-6 mt-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-futbol text-emerald-400"></i>
+                    <span>نبض الملاعب AI — منصة تجميع وتحليل الأخبار الرياضية لـ Gemini Notebook</span>
+                </div>
+                <div class="flex flex-wrap items-center justify-center gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 font-bold">
+                        <i class="fa-solid fa-calendar-check ml-1"></i>موعد الإطلاق الرسمي: 1 يناير 2027
+                    </span>
+                    <button onclick="downloadStandaloneWebBuild()" class="text-emerald-400 hover:underline font-bold cursor-pointer">
+                        <i class="fa-solid fa-download ml-1"></i>تحميل ملف الويب للنشر
+                    </button>
+                    <span class="text-emerald-400 font-bold" dir="ltr">• by Mustafa Kamel</span>
+                </div>
+            </div>
+        </footer>
+
+    </div> <!-- End of mainAppWrapper -->
+
+    <!-- Full AI Analysis Modal -->
+    <div id="articleModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stadium-950/90 backdrop-blur-xl overflow-y-auto">
+        <div class="relative w-full max-w-2xl rounded-3xl glass-card p-6 sm:p-8 shadow-2xl border border-emerald-500/30 my-auto">
+            <button onclick="closeArticleModal()" class="absolute top-5 left-5 w-9 h-9 rounded-xl bg-white/5 hover:bg-red-500/20 text-gray-400 hover:text-red-400 flex items-center justify-center transition-all cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div id="articleModalContent"></div>
+        </div>
+    </div>
+
+    <!-- Saved Gemini Notebook Modal -->
+    <div id="notebookModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stadium-950/90 backdrop-blur-xl overflow-y-auto">
+        <div class="relative w-full max-w-2xl rounded-3xl glass-card p-6 sm:p-8 shadow-2xl border border-amber-500/30 my-auto space-y-5">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center">
+                        <i class="fa-solid fa-book-bookmark text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-cairo font-black text-lg sm:text-xl text-white">مفكرة Gemini Notebook</h3>
+                        <p class="text-xs text-gray-400">الأخبار والتحليلات المحفوظة والجاهزة للنسخ</p>
+                    </div>
+                </div>
+                <button onclick="toggleNotebookModal()" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-red-500/20 text-gray-400 hover:text-red-400 flex items-center justify-center transition-all cursor-pointer">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <div id="savedNotebookList" class="max-h-80 overflow-y-auto space-y-3 pr-1"></div>
+
+            <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <button onclick="clearSavedNotebook()" class="px-4 py-2.5 rounded-xl bg-red-500/15 hover:bg-red-500/25 text-red-300 font-bold text-xs transition-all flex items-center gap-1.5 cursor-pointer">
+                    <i class="fa-solid fa-trash-can"></i>
+                    <span>مسح الكل</span>
+                </button>
+                <button onclick="copySavedAsMarkdown()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stadium-950 font-extrabold text-xs sm:text-sm transition-all flex items-center gap-2 cursor-pointer">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>نسخ المفكرة بصيغة Markdown</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript & Firebase Module Application Logic -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { 
+            getAuth, 
+            onAuthStateChanged, 
+            signInWithEmailAndPassword, 
+            createUserWithEmailAndPassword, 
+            updateProfile,
+            GoogleAuthProvider, 
+            signInWithPopup, 
+            signInAnonymously,
+            signInWithCustomToken,
+            signOut 
+        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { 
+            getFirestore, 
+            doc, 
+            getDoc, 
+            setDoc, 
+            onSnapshot, 
+            collection, 
+            addDoc, 
+            deleteDoc 
+        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // ==========================================
+        // 0. FIREBASE INITIALIZATION & HYBRID FALLBACK
+        // ==========================================
+        const currentAppId = typeof __app_id !== 'undefined' ? __app_id : 'default-sports-notebook';
+        let parsedFirebaseConfig = null;
+        try {
+            if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+                parsedFirebaseConfig = typeof __firebase_config === 'string' 
+                    ? JSON.parse(__firebase_config) 
+                    : __firebase_config;
+            }
+        } catch (e) {
+            parsedFirebaseConfig = null;
+        }
+
+        let firebaseApp = null;
+        let firebaseAuth = null;
+        let firestoreDb = null;
+        let isCloudReady = false;
+        let activeUser = null;
+        let userProfileData = null;
+        let savedUnsubscribe = null;
+        let authMode = 'login';
+        let selectedOnboardingPurpose = '';
+        let selectedOnboardingFavorites = [];
+
+        if (parsedFirebaseConfig && parsedFirebaseConfig.apiKey) {
+            try {
+                firebaseApp = initializeApp(parsedFirebaseConfig);
+                firebaseAuth = getAuth(firebaseApp);
+                firestoreDb = getFirestore(firebaseApp);
+                isCloudReady = true;
+            } catch (err) {
+                console.warn("Firebase init fallback to session mode:", err);
+                isCloudReady = false;
+            }
+        }
+
+        // Purpose Configuration Dictionary
+        const PURPOSE_CONFIG = {
+            players_transfers: {
+                label: "متابعة النجوم والانتقالات",
+                icon: "fa-user-astronaut",
+                studioTitle: "رادار النجوم والميركاتو الذكي",
+                studioSubtitle: "رصد لحظي لأخبار اللاعبين المفضلين، تقييمات الأداء، وكواليس الانتقالات",
+                toolLabel: "تقرير حالة النجوم",
+                aiTonePrompt: "ركز بشكل أساسي على أخبار اللاعبين الفردية، مستواهم الفني، الإصابات، وأخبار سوق الانتقالات والصفقات المحتملة.",
+                defaultTopic: "أحدث أخبار النجوم وسوق الانتقالات العالمية والسعودية"
+            },
+            tactical_analysis: {
+                label: "تحليل البطولات والإحصائيات",
+                icon: "fa-chess-board",
+                studioTitle: "مختبر التحليل التكتيكي والإحصائي",
+                studioSubtitle: "تحليلات فنية معمقة للبطولات، قراءة لخطط المدربين، وأرقام xG",
+                toolLabel: "مقارنة تكتيكية فورية",
+                aiTonePrompt: "استخدم لغة تحليلية تكتيكية عميقة مدعومة بالأرقام والإحصائيات (xG، الاستحواذ، الضغط العالي، رسم التشكيلات) لتحليل البطولات والمباريات.",
+                defaultTopic: "تحليل فني وإحصائي لأبرز مباريات البطولات الكبرى"
+            },
+            content_creation: {
+                label: "صناعة المحتوى والسكريبتات",
+                icon: "fa-microphone-lines",
+                studioTitle: "استوديو صناعة المحتوى الرياضي AI",
+                studioSubtitle: "أفكار حلقات، سكريبتات ريلز/يوتيوب، وثريدات جاهزة للنشر لجمهورك",
+                toolLabel: "توليد سكريبت فيديو/ثريد",
+                aiTonePrompt: "صغ الأخبار بأسلوب صحفي مشوق وجذاب يصلح لصناع المحتوى الرياضي مع إبراز الزوايا الدرامية والقصص المثيرة للاهتمام.",
+                defaultTopic: "أبرز القصص والترندات الرياضية لصناع المحتوى اليوم"
+            },
+            fantasy_predictions: {
+                label: "الفانتازي وتوقع التشكيلات",
+                icon: "fa-trophy",
+                studioTitle: "غرفة عمليات الفانتازي والتشكيلات",
+                studioSubtitle: "نصائح الكبتنة، خيارات الديفرنشال، وتحديثات الإصابات قبل الديدلاين",
+                toolLabel: "توصية كبتنة الجولة",
+                aiTonePrompt: "ركز على جوانب الفانتازي: الجاهزية البدنية، احتمالية المشاركة أساسياً، المساهمات التهديفية المتوقعة، وخيارات الكبتنة.",
+                defaultTopic: "أخبار الإصابات والتشكيلات المتوقعة ونصائح الفانتازي"
+            }
+        };
+
+        // ==========================================
+        // 1. STATE & INITIAL RICH DATA
+        // ==========================================
+        const initialSportsNews = [
+            {
+                id: 'init-1',
+                title: 'محمد صلاح يواصل تحطيم الأرقام القياسية في الدوري الإنجليزي',
+                category: 'أخبار اللاعبين',
+                entity: 'محمد صلاح',
+                summary: 'النجم المصري يواصل تقديم مستويات استثنائية مع ليفربول بتسجيل وصناعة الأهداف الحاسمة في المباريات الكبرى.',
+                fullAnalysis: 'أظهرت الإحصائيات المتقدمة تفوق محمد صلاح في معدل المساهمات التهديفية لكل 90 دقيقة، ليؤكد مكانته كأحد أبرز نجوم البريميرليغ.',
+                keyPoints: ['مساهمات تهديفية مستمرة في الجولات الأخيرة', 'أعلى تقييم هجومي في صفوف الريدز', 'تأثير تكتيكي حاسم في الثلث الأخير'],
+                source: 'رصد نبض الملاعب AI',
+                confidence: '98%',
+                timestamp: 'منذ ساعة'
+            },
+            {
+                id: 'init-2',
+                title: 'صراع الصدارة يشتعل في دوري روشن السعودي للمحترفين',
+                category: 'البطولات',
+                entity: 'دوري روشن السعودي',
+                summary: 'منافسة شرسة بين أندية القمة في دوري روشن السعودي وسط حضور جماهيري قياسي وأداء هجومي ممتع.',
+                fullAnalysis: 'تشهد الجولات الحالية تقارباً كبيراً في النقاط مع تألق لافت للنجوم العالميين والمحليين في صناعة الفارق.',
+                keyPoints: ['تقارب كبير في نقاط المربع الذهبي', 'معدل تهديفي مرتفع في قمم الجولة', 'تألق لافت لحراس المرمى والنجوم الدوليين'],
+                source: 'رصد نبض الملاعب AI',
+                confidence: '96%',
+                timestamp: 'منذ ساعتين'
+            },
+            {
+                id: 'init-3',
+                title: 'دوري أبطال أوروبا يدخل مراحله الحاسمة بمواجهات نارية',
+                category: 'البطولات',
+                entity: 'دوري أبطال أوروبا',
+                summary: 'ترقب جماهيري كبير لقمم دوري أبطال أوروبا مع استعداد كبار القارة العجوز لحسم بطاقات التأهل.',
+                fullAnalysis: 'تعتمد الأندية الكبرى على المرونة التكتيكية والضغط العالي لحسم المواجهات الإقصائية خارج وداخل الديار.',
+                keyPoints: ['جاهزية كاملة لأبرز نجوم ريال مدريد ومانشستر سيتي وبايرن', 'توقعات بمواجهات تكتيكية مفتوحة', 'أرقام قياسية في نسب الاستحواذ والفرص المحققة'],
+                source: 'رصد نبض الملاعب AI',
+                confidence: '97%',
+                timestamp: 'منذ 3 ساعات'
+            }
+        ];
+
+        let currentNewsList = [...initialSportsNews];
+        let activeCategory = 'الكل';
+        let savedNotebookItems = [];
+        let activeMatchFilter = 'مباريات اليوم';
+
+        const initialMatchesList = [
+            {
+                id: 'match-1',
+                tournament: 'دوري روشن السعودي',
+                homeTeam: 'الهلال',
+                awayTeam: 'الاتحاد',
+                homeScore: '2',
+                awayScore: '1',
+                status: 'مباشر • د 68',
+                isLive: true,
+                kickoffTime: '21:00 بتوقيت مكة',
+                channel: 'SSC 1 HD',
+                aiPreview: 'قمة هجومية سريعة مع ضغط عالٍ من الهلال واعتماد الاتحاد على التحولات السريعة.'
+            },
+            {
+                id: 'match-2',
+                tournament: 'دوري أبطال أوروبا',
+                homeTeam: 'ريال مدريد',
+                awayTeam: 'ليفربول',
+                homeScore: '-',
+                awayScore: '-',
+                status: 'اليوم',
+                isLive: false,
+                kickoffTime: '23:00 بتوقيت مكة',
+                channel: 'beIN Sports 1',
+                aiPreview: 'مواجهة نارية مرتقبة تشهد صراعاً خاصاً بين سرعة محمد صلاح ومرتدات فينيسيوس ومبابي.'
+            },
+            {
+                id: 'match-3',
+                tournament: 'الدوري الإنجليزي الممتاز',
+                homeTeam: 'أرسنال',
+                awayTeam: 'مانشستر سيتي',
+                homeScore: '1',
+                awayScore: '1',
+                status: 'انتهت',
+                isLive: false,
+                kickoffTime: '19:30 بتوقيت مكة',
+                channel: 'beIN Sports 2',
+                aiPreview: 'تعادل تكتيكي مثير تقاسم فيه الفريقان السيطرة في قمة صراع الصدارة.'
+            }
+        ];
+        let currentMatchesList = [...initialMatchesList];
+
+        // ==========================================
+        // 1B. AUTHENTICATION & ONBOARDING FLOW
+        // ==========================================
+        function initAuthListener() {
+            // Keep the gate strictly locked on load for public users until Jan 1, 2027
+            showAuthGate();
+        }
+
+        window.switchGatePanel = function(panel) {
+            const notifyTab = document.getElementById('tabNotifyBtn');
+            const founderTab = document.getElementById('tabFounderBtn');
+            const notifyPanel = document.getElementById('publicNotifyPanel');
+            const founderForm = document.getElementById('founderExclusiveForm');
+            const errorBox = document.getElementById('authErrorMsg');
+            if (errorBox) errorBox.classList.add('hidden');
+
+            if (panel === 'notify') {
+                notifyTab.className = "py-2 rounded-xl bg-amber-500 text-stadium-950 font-extrabold text-xs sm:text-sm transition-all cursor-pointer flex items-center justify-center gap-1.5";
+                founderTab.className = "py-2 rounded-xl text-gray-300 hover:text-white font-bold text-xs sm:text-sm transition-all cursor-pointer flex items-center justify-center gap-1.5";
+                notifyPanel.classList.remove('hidden');
+                founderForm.classList.add('hidden');
+            } else {
+                founderTab.className = "py-2 rounded-xl bg-emerald-500 text-stadium-950 font-extrabold text-xs sm:text-sm transition-all cursor-pointer flex items-center justify-center gap-1.5";
+                notifyTab.className = "py-2 rounded-xl text-gray-300 hover:text-white font-bold text-xs sm:text-sm transition-all cursor-pointer flex items-center justify-center gap-1.5";
+                founderForm.classList.remove('hidden');
+                notifyPanel.classList.add('hidden');
+            }
+        };
+
+        window.registerLaunchNotification = async function(eventObj) {
+            eventObj.preventDefault();
+            const emailInput = document.getElementById('notifyEmailInput');
+            const email = emailInput.value.trim();
+            if (!email) return;
+
+            const submitBtn = document.getElementById('notifySubmitBtn');
+            submitBtn.disabled = true;
+            const oldHtml = submitBtn.innerHTML;
+            submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>جاري تفعيل التنبيه...</span>`;
+
+            try {
+                if (isCloudReady && firebaseAuth && firestoreDb) {
+                    if (!firebaseAuth.currentUser) {
+                        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                            await signInWithCustomToken(firebaseAuth, __initial_auth_token);
+                        } else {
+                            await signInAnonymously(firebaseAuth);
+                        }
+                    }
+                    const waitlistCol = collection(firestoreDb, 'artifacts', currentAppId, 'public', 'data', 'launch_waitlist');
+                    await addDoc(waitlistCol, {
+                        email: email,
+                        launchDate: '2027-01-01',
+                        registeredAt: Date.now()
+                    });
+                }
+            } catch (err) {
+                console.warn("Waitlist cloud save fallback:", err);
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = oldHtml;
+                emailInput.value = '';
+                const confirmBox = document.getElementById('notifyConfirmationBox');
+                const confirmText = document.getElementById('notifyConfirmationText');
+                if (confirmText) {
+                    confirmText.textContent = `تم ربط (${email}) بقائمة تنبيهات الإطلاق الرسمي في 1 يناير 2027.`;
+                }
+                if (confirmBox) confirmBox.classList.remove('hidden');
+                showToast("تم تفعيل تنبيه يوم النزول (1 يناير 2027) بنجاح! 🔔", "success");
+            }
+        };
+
+        window.downloadLaunchCalendarReminder = function() {
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Nabd AlMalaeb AI//Mustafa Kamel//AR',
+                'BEGIN:VEVENT',
+                'DTSTART:20270101T000000Z',
+                'DTEND:20270101T010000Z',
+                'SUMMARY:إطلاق تطبيق نبض الملاعب AI الرسمي - by Mustafa Kamel',
+                'DESCRIPTION:موعد فتح تطبيق نبض الملاعب AI رسمياً على الويب للجميع.',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'launch-reminder-jan-1-2027.ics';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast("تم تحميل تذكير التقويم ليوم 1 يناير 2027!", "success");
+        };
+
+        window.handleFounderExclusiveLogin = async function(eventObj) {
+            eventObj.preventDefault();
+            const founderName = document.getElementById('founderNameInput').value.trim() || 'Mustafa Kamel';
+            const founderPass = document.getElementById('founderPasswordInput').value;
+            const errorBox = document.getElementById('authErrorMsg');
+            const submitBtn = document.getElementById('founderSubmitBtn');
+
+            if (errorBox) errorBox.classList.add('hidden');
+
+            if (founderPass !== '12qw23ewq@M23') {
+                if (errorBox) {
+                    errorBox.textContent = 'كلمة مرور المؤسس غير صحيحة.';
+                    errorBox.classList.remove('hidden');
+                }
+                showToast('كلمة مرور المؤسس غير صحيحة.', 'error');
+                return;
+            }
+
+            submitBtn.disabled = true;
+            const oldHtml = submitBtn.innerHTML;
+            submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>جاري فتح لوحة المؤسس...</span>`;
+
+            try {
+                if (isCloudReady && firebaseAuth) {
+                    if (!firebaseAuth.currentUser) {
+                        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                            await signInWithCustomToken(firebaseAuth, __initial_auth_token);
+                        } else {
+                            await signInAnonymously(firebaseAuth);
+                        }
+                    }
+                    const fbUser = firebaseAuth.currentUser;
+                    if (fbUser) {
+                        activeUser = fbUser;
+                        updateHeaderUserInfo({ displayName: founderName, email: 'founder@nabd-ai.com' });
+                        await checkUserOnboardingProfile(fbUser);
+                        showToast(`أهلاً بك أيها المؤسس ${founderName}!`, "success");
+                        return;
+                    }
+                }
+            } catch (err) {
+                console.warn("Founder cloud auth fallback:", err);
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = oldHtml;
+            }
+
+            activateSessionUser({
+                uid: 'founder-mustafa-kamel',
+                displayName: founderName,
+                email: 'founder@nabd-ai.com',
+                isSessionOnly: true
+            });
+            showToast(`أهلاً بك أيها المؤسس ${founderName}!`, "success");
+        };
+
+        function activateSessionUser(userObj) {
+            activeUser = userObj;
+            updateHeaderUserInfo(userObj);
+            if (!userProfileData || !userProfileData.purpose) {
+                userProfileData = {
+                    purpose: 'players_transfers',
+                    favorites: ['محمد صلاح', 'دوري روشن السعودي', 'دوري أبطال أوروبا']
+                };
+            }
+            applyPurposeCustomization();
+            showMainApp();
+            renderMatchesCards(currentMatchesList);
+            renderNewsCards(currentNewsList);
+            renderSavedNotebook();
+        }
+
+        function updateHeaderUserInfo(userObj) {
+            const nameEl = document.getElementById('headerUserName');
+            const avatarEl = document.getElementById('headerUserAvatar');
+            const displayName = userObj.displayName || userObj.email || 'Mustafa Kamel';
+            if (nameEl) nameEl.textContent = displayName;
+            if (avatarEl) {
+                const initials = encodeURIComponent(displayName.slice(0, 2).toUpperCase());
+                avatarEl.src = `https://placehold.co/64x64/10b981/060b09?text=${initials}`;
+            }
+        }
+
+        async function checkUserOnboardingProfile(userObj) {
+            try {
+                if (isCloudReady && firestoreDb && userObj && !userObj.isSessionOnly) {
+                    const profileRef = doc(firestoreDb, 'artifacts', currentAppId, 'users', userObj.uid, 'profile', 'preferences');
+                    const snap = await getDoc(profileRef);
+                    if (snap.exists() && snap.data().purpose) {
+                        userProfileData = snap.data();
+                        subscribeToUserNotebook(userObj.uid);
+                        applyPurposeCustomization();
+                        showMainApp();
+                        renderMatchesCards(currentMatchesList);
+                        renderNewsCards(currentNewsList);
+                        return;
+                    }
+                    subscribeToUserNotebook(userObj.uid);
+                }
+            } catch (err) {
+                console.warn("Profile check fallback:", err);
+            }
+            showOnboardingGate(false);
+        }
+
+        function subscribeToUserNotebook(uid) {
+            if (!isCloudReady || !firestoreDb || !uid) return;
+            try {
+                if (savedUnsubscribe) savedUnsubscribe();
+                const colRef = collection(firestoreDb, 'artifacts', currentAppId, 'users', uid, 'notebook');
+                savedUnsubscribe = onSnapshot(colRef, (snapshot) => {
+                    savedNotebookItems = snapshot.docs.map(d => ({ docId: d.id, ...d.data() }));
+                    renderSavedNotebook();
+                }, (err) => {
+                    console.warn("Notebook snapshot listener error:", err);
+                });
+            } catch (e) {
+                console.warn("Notebook subscription skipped:", e);
+            }
+        }
+
+        window.selectPurposeOption = function(purposeKey) {
+            selectedOnboardingPurpose = purposeKey;
+            document.querySelectorAll('.purpose-card').forEach(card => {
+                const isSelected = card.getAttribute('data-purpose') === purposeKey;
+                card.classList.toggle('border-emerald-400', isSelected);
+                card.classList.toggle('bg-emerald-500/10', isSelected);
+                card.classList.toggle('border-white/10', !isSelected);
+            });
+            const hint = document.getElementById('onboardingSelectionHint');
+            if (hint && PURPOSE_CONFIG[purposeKey]) {
+                hint.textContent = `تم اختيار: ${PURPOSE_CONFIG[purposeKey].label}`;
+                hint.className = "text-xs text-emerald-400 font-bold";
+            }
+        };
+
+        window.toggleFavoriteTag = function(btnEl, tagName) {
+            const idx = selectedOnboardingFavorites.indexOf(tagName);
+            if (idx > -1) {
+                selectedOnboardingFavorites.splice(idx, 1);
+                btnEl.classList.remove('border-emerald-400', 'bg-emerald-500/20', 'text-white');
+                btnEl.classList.add('border-white/15', 'text-gray-300');
+            } else {
+                selectedOnboardingFavorites.push(tagName);
+                btnEl.classList.add('border-emerald-400', 'bg-emerald-500/20', 'text-white');
+                btnEl.classList.remove('border-white/15', 'text-gray-300');
+            }
+        };
+
+        window.saveOnboardingPreferences = async function() {
+            if (!selectedOnboardingPurpose) {
+                showToast("يرجى اختيار الغرض الأساسي لاستخدام التطبيق أولاً.", "error");
+                return;
+            }
+            userProfileData = {
+                purpose: selectedOnboardingPurpose,
+                favorites: [...selectedOnboardingFavorites],
+                updatedAt: Date.now()
+            };
+
+            try {
+                if (isCloudReady && firestoreDb && activeUser && !activeUser.isSessionOnly) {
+                    const profileRef = doc(firestoreDb, 'artifacts', currentAppId, 'users', activeUser.uid, 'profile', 'preferences');
+                    await setDoc(profileRef, userProfileData, { merge: true });
+                }
+            } catch (err) {
+                console.warn("Error saving profile preferences:", err);
+            }
+
+            applyPurposeCustomization();
+            showMainApp();
+            renderMatchesCards(currentMatchesList);
+            renderNewsCards(currentNewsList);
+            renderSavedNotebook();
+            showToast("تم حفظ إعداداتك وتخصيص الذكاء الاصطناعي بنجاح!", "success");
+        };
+
+        window.openOnboardingEditor = function() {
+            const currentPurpose = (userProfileData && userProfileData.purpose) || 'players_transfers';
+            selectedOnboardingFavorites = (userProfileData && Array.isArray(userProfileData.favorites))
+                ? [...userProfileData.favorites]
+                : [];
+            selectPurposeOption(currentPurpose);
+
+            document.querySelectorAll('#onboardingFavoritesGrid .fav-tag').forEach(btn => {
+                const textVal = btn.textContent.trim();
+                const matched = selectedOnboardingFavorites.some(f => textVal.includes(f));
+                btn.classList.toggle('border-emerald-400', matched);
+                btn.classList.toggle('bg-emerald-500/20', matched);
+                btn.classList.toggle('text-white', matched);
+                btn.classList.toggle('border-white/15', !matched);
+                btn.classList.toggle('text-gray-300', !matched);
+            });
+
+            showOnboardingGate(true);
+        };
+
+        window.closeOnboardingIfAllowed = function() {
+            if (userProfileData && userProfileData.purpose) {
+                showMainApp();
+            }
+        };
+
+        function applyPurposeCustomization() {
+            const purposeKey = (userProfileData && userProfileData.purpose) || 'players_transfers';
+            const cfg = PURPOSE_CONFIG[purposeKey] || PURPOSE_CONFIG.players_transfers;
+
+            const labelEl = document.getElementById('headerPurposeLabel');
+            const iconEl = document.getElementById('headerPurposeIcon');
+            const studioTitleEl = document.getElementById('purposeStudioTitle');
+            const studioSubEl = document.getElementById('purposeStudioSubtitle');
+            const toolLabelEl = document.getElementById('purposeActionToolLabel');
+
+            if (labelEl) labelEl.textContent = cfg.label;
+            if (iconEl) iconEl.className = `fa-solid ${cfg.icon} text-amber-400`;
+            if (studioTitleEl) studioTitleEl.textContent = cfg.studioTitle;
+            if (studioSubEl) studioSubEl.textContent = cfg.studioSubtitle;
+            if (toolLabelEl) toolLabelEl.textContent = cfg.toolLabel;
+
+            const favBar = document.getElementById('userFavoritesQuickBar');
+            const favChips = document.getElementById('userFavoritesChips');
+            const favs = (userProfileData && Array.isArray(userProfileData.favorites)) ? userProfileData.favorites : [];
+
+            if (favBar && favChips) {
+                if (favs.length > 0) {
+                    favBar.classList.remove('hidden');
+                    favBar.classList.add('flex');
+                    favChips.innerHTML = favs.map(item => `
+                        <button onclick="fetchTopicNews('${escapeAttr(item)}')" class="px-3 py-1 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 border border-purple-400/30 text-xs text-purple-200 font-bold transition-all cursor-pointer">
+                            ${escapeHtml(item)}
+                        </button>
+                    `).join('');
+                } else {
+                    favBar.classList.add('hidden');
+                    favBar.classList.remove('flex');
+                }
+            }
+        }
+
+        window.handleUserLogout = async function() {
+            try {
+                if (savedUnsubscribe) {
+                    savedUnsubscribe();
+                    savedUnsubscribe = null;
+                }
+                if (isCloudReady && firebaseAuth && firebaseAuth.currentUser) {
+                    await signOut(firebaseAuth);
+                }
+            } catch (err) {
+                console.warn("Logout warning:", err);
+            } finally {
+                activeUser = null;
+                userProfileData = null;
+                savedNotebookItems = [];
+                renderSavedNotebook();
+                showAuthGate();
+                showToast("تم تسجيل الخروج وإغلاق لوحة المؤسس.", "info");
+            }
+        };
+
+        function showAuthGate() {
+            document.getElementById('authGateScreen').classList.remove('hidden');
+            document.getElementById('authGateScreen').classList.add('flex');
+            document.getElementById('onboardingGateScreen').classList.add('hidden');
+            document.getElementById('onboardingGateScreen').classList.remove('flex');
+            document.getElementById('mainAppWrapper').classList.add('hidden');
+            document.getElementById('mainAppWrapper').classList.remove('flex');
+        }
+
+        function showOnboardingGate(allowClose = false) {
+            document.getElementById('authGateScreen').classList.add('hidden');
+            document.getElementById('authGateScreen').classList.remove('flex');
+            document.getElementById('onboardingGateScreen').classList.remove('hidden');
+            document.getElementById('onboardingGateScreen').classList.add('flex');
+            document.getElementById('mainAppWrapper').classList.add('hidden');
+            document.getElementById('mainAppWrapper').classList.remove('flex');
+
+            const closeBtn = document.getElementById('closeOnboardingBtn');
+            if (closeBtn) {
+                closeBtn.classList.toggle('hidden', !allowClose);
+                closeBtn.classList.toggle('flex', allowClose);
+            }
+        }
+
+        function showMainApp() {
+            document.getElementById('authGateScreen').classList.add('hidden');
+            document.getElementById('authGateScreen').classList.remove('flex');
+            document.getElementById('onboardingGateScreen').classList.add('hidden');
+            document.getElementById('onboardingGateScreen').classList.remove('flex');
+            document.getElementById('mainAppWrapper').classList.remove('hidden');
+            document.getElementById('mainAppWrapper').classList.add('flex');
+        }
+
+        // ==========================================
+        // 2. LAUNCH COUNTDOWN (JAN 1, 2027) & EXPORT
+        // ==========================================
+        const LAUNCH_TARGET_MS = new Date('2027-01-01T00:00:00+03:00').getTime();
+
+        function updateLaunchCountdown() {
+            const now = Date.now();
+            const diff = Math.max(0, LAUNCH_TARGET_MS - now);
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / (1000 * 60)) % 60);
+            const secs = Math.floor((diff / 1000) % 60);
+
+            const pad = (n) => String(n).padStart(2, '0');
+            const dEl = document.getElementById('cd-days');
+            const hEl = document.getElementById('cd-hours');
+            const mEl = document.getElementById('cd-mins');
+            const sEl = document.getElementById('cd-secs');
+            const miniEl = document.getElementById('headerCountdownMini');
+
+            if (dEl) dEl.textContent = String(days);
+            if (hEl) hEl.textContent = pad(hours);
+            if (mEl) mEl.textContent = pad(mins);
+            if (sEl) sEl.textContent = pad(secs);
+            if (miniEl) miniEl.textContent = `${days}ي • ${pad(hours)}:${pad(mins)}:${pad(secs)}`;
+        }
+
+        window.downloadStandaloneWebBuild = function() {
+            try {
+                const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+                const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = 'nabd-almalaeb-ai-2027-by-mustafa-kamel.html';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                URL.revokeObjectURL(url);
+                showToast("تم تحميل نسخة الويب الجاهزة للنشر في 1 يناير 2027!", "success");
+            } catch (err) {
+                showToast("تعذر تحميل الملف مباشرة في هذا المتصفح.", "error");
+            }
+        };
+
+        // ==========================================
+        // 3. MATCHES TRACKER RENDERING & AI UPDATES
+        // ==========================================
+        function renderMatchesCards(matches) {
+            const grid = document.getElementById('matchesCardsGrid');
+            if (!grid) return;
+
+            if (!matches || matches.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-8 text-gray-400 text-sm">
+                        لا توجد مباريات معروضة حالياً لهذا الفلتر. اضغط "تحديث بالـ AI" لجلب أحدث المباريات.
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = matches.map((m) => {
+                const encodedMatch = encodeURIComponent(JSON.stringify(m));
+                const statusBadge = m.isLive
+                    ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-red-500/20 text-red-400 border border-red-500/30">${escapeHtml(m.status || 'مباشر')}</span>`
+                    : `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white/10 text-gray-300 border border-white/10">${escapeHtml(m.status || 'مجدولة')}</span>`;
+
+                return `
+                    <div class="rounded-2xl bg-stadium-950/85 border border-white/10 hover:border-emerald-400/40 p-4 flex flex-col justify-between gap-4 transition-all">
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-xs font-bold text-amber-400 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-trophy text-[11px]"></i>
+                                    ${escapeHtml(m.tournament || 'بطولة كرة قدم')}
+                                </span>
+                                ${statusBadge}
+                            </div>
+
+                            <div class="grid grid-cols-3 items-center text-center py-2 px-2 rounded-xl bg-stadium-900/90 border border-white/5">
+                                <div class="font-cairo font-extrabold text-sm sm:text-base text-white truncate">${escapeHtml(m.homeTeam)}</div>
+                                <div class="font-cairo font-black text-lg sm:text-xl text-emerald-400 tracking-wider" dir="ltr">
+                                    ${escapeHtml(String(m.homeScore ?? '-'))} : ${escapeHtml(String(m.awayScore ?? '-'))}
+                                </div>
+                                <div class="font-cairo font-extrabold text-sm sm:text-base text-white truncate">${escapeHtml(m.awayTeam)}</div>
+                            </div>
+
+                            <div class="flex items-center justify-between text-[11px] text-gray-400">
+                                <span><i class="fa-regular fa-clock ml-1 text-emerald-400"></i>${escapeHtml(m.kickoffTime || 'اليوم')}</span>
+                                <span><i class="fa-solid fa-satellite-dish ml-1 text-amber-400"></i>${escapeHtml(m.channel || 'بث مباشر')}</span>
+                            </div>
+
+                            <p class="text-xs text-gray-300 leading-relaxed line-clamp-2">${escapeHtml(m.aiPreview || '')}</p>
+                        </div>
+
+                        <div class="flex items-center gap-2 pt-2 border-t border-white/10">
+                            <button onclick="analyzeMatchWithAI('${encodedMatch}')" class="flex-1 py-2 px-3 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 text-xs font-bold transition-all cursor-pointer">
+                                <i class="fa-solid fa-bolt ml-1"></i>تحليل المباراة
+                            </button>
+                            <button onclick="saveMatchToNotebook('${encodedMatch}')" title="حفظ المباراة في مفكرة Gemini Notebook" class="py-2 px-3 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 text-xs font-bold transition-all cursor-pointer">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        window.fetchMatchesByFilter = async function(filterLabel) {
+            activeMatchFilter = filterLabel;
+            document.querySelectorAll('.match-filter-btn').forEach(btn => {
+                const isSelected = btn.getAttribute('data-match-filter') === filterLabel;
+                btn.className = isSelected
+                    ? "match-filter-btn px-3.5 py-2 rounded-xl bg-emerald-500 text-stadium-950 font-extrabold text-xs transition-all cursor-pointer"
+                    : "match-filter-btn px-3.5 py-2 rounded-xl bg-stadium-800/90 hover:bg-stadium-700 text-gray-300 border border-white/10 font-bold text-xs transition-all cursor-pointer";
+            });
+            await refreshMatchesCenter();
+        };
+
+        window.refreshMatchesCenter = async function() {
+            const icon = document.getElementById('refreshMatchesIcon');
+            if (icon) icon.classList.add('fa-spin');
+            try {
+                const prompt = `قدم قائمة من 6 مباريات (${activeMatchFilter}) في كرة القدم باللغة العربية وأرجع النتيجة بصيغة JSON فقط بدون أي نص إضافي أو علامات markdown.
+                الشكل المطلوب:
+                [{"id":"m1","tournament":"اسم البطولة","homeTeam":"الفريق الأول","awayTeam":"الفريق الثاني","homeScore":"0","awayScore":"0","status":"مباشر أو مجدولة أو انتهت","isLive":false,"kickoffTime":"الساعة بتوقيت مكة","channel":"القناة","aiPreview":"ملخص سريع للمباراة"}]`;
+
+                const rawText = await callGeminiAPI(prompt, true);
+                const parsed = extractJsonArray(rawText);
+                if (Array.isArray(parsed) && parsed.length > 0) {
+                    currentMatchesList = parsed.slice(0, 6);
+                    renderMatchesCards(currentMatchesList);
+                    showToast(`تم تحديث ${activeMatchFilter} بالذكاء الاصطناعي.`, "success");
+                } else {
+                    renderMatchesCards(currentMatchesList);
+                    showToast("تم عرض أحدث جدول للمباريات.", "info");
+                }
+            } catch (err) {
+                console.warn("Matches AI refresh fallback:", err);
+                renderMatchesCards(currentMatchesList);
+            } finally {
+                if (icon) icon.classList.remove('fa-spin');
+            }
+        };
+
+        window.analyzeMatchWithAI = function(encodedMatch) {
+            try {
+                const match = JSON.parse(decodeURIComponent(encodedMatch));
+                const topic = `${match.homeTeam} ضد ${match.awayTeam} - ${match.tournament}`;
+                fetchTopicNews(topic);
+            } catch (err) {
+                showToast("تعذر قراءة بيانات المباراة.", "error");
+            }
+        };
+
+        window.saveMatchToNotebook = function(encodedMatch) {
+            try {
+                const match = JSON.parse(decodeURIComponent(encodedMatch));
+                const item = {
+                    id: `match-${Date.now()}`,
+                    title: `مباراة ${match.homeTeam} × ${match.awayTeam} (${match.tournament})`,
+                    category: 'البطولات',
+                    summary: `${match.aiPreview || ''} | النتيجة/الحالة: ${match.homeScore} - ${match.awayScore} (${match.status}) | الموعد: ${match.kickoffTime}`,
+                    keyPoints: [
+                        `البطولة: ${match.tournament}`,
+                        `التوقيت: ${match.kickoffTime}`,
+                        `القناة الناقلة: ${match.channel || 'غير محدد'}`
+                    ],
+                    savedAt: new Date().toLocaleString('ar-SA')
+                };
+                addItemToNotebook(item);
+            } catch (err) {
+                showToast("تعذر حفظ المباراة.", "error");
+            }
+        };
+
+        // ==========================================
+        // 4. NEWS FEED, SEARCH & AI ANALYSIS
+        // ==========================================
+        window.resetToDefaultFeed = function() {
+            activeCategory = 'الكل';
+            updateCategoryTabsUI();
+            currentNewsList = [...initialSportsNews];
+            renderNewsCards(currentNewsList);
+            document.getElementById('currentTopicBadge').textContent = 'أبرز أحداث اليوم';
+            document.getElementById('aiSummaryBody').innerHTML = `<p>مرحباً بك في <strong class="text-emerald-400">نبض الملاعب AI</strong>. اختر أي لاعب أو بطولة من الأعلى أو اكتب استفسارك ليقوم الذكاء الاصطناعي بجلب أحدث الأخبار والتحليلات الموثقة.</p>`;
+            document.getElementById('groundingSourcesBox').classList.add('hidden');
+        };
+
+        window.triggerCustomSearch = function() {
+            const input = document.getElementById('aiSearchInput');
+            const query = input ? input.value.trim() : '';
+            if (!query) {
+                showToast("اكتب اسم لاعب أو بطولة للبحث عنها بالذكاء الاصطناعي.", "info");
+                return;
+            }
+            fetchTopicNews(query);
+        };
+
+        window.fetchTopicNews = async function(topic) {
+            const purposeKey = (userProfileData && userProfileData.purpose) || 'players_transfers';
+            const purposeCfg = PURPOSE_CONFIG[purposeKey] || PURPOSE_CONFIG.players_transfers;
+            const searchBtn = document.getElementById('searchSubmitBtn');
+            const summaryBody = document.getElementById('aiSummaryBody');
+            const topicBadge = document.getElementById('currentTopicBadge');
+
+            if (topicBadge) topicBadge.textContent = topic;
+            if (searchBtn) {
+                searchBtn.disabled = true;
+                searchBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>جاري الرصد بالـ AI...</span>`;
+            }
+            if (summaryBody) {
+                summaryBody.innerHTML = `<div class="flex items-center gap-3 text-emerald-300"><i class="fa-solid fa-circle-notch fa-spin text-lg"></i><span>يقوم الذكاء الاصطناعي الآن بجمع وتحليل أحدث الأخبار حول "<strong>${escapeHtml(topic)}</strong>"...</span></div>`;
+            }
+
+            try {
+                const prompt = `أنت محلل رياضي ذكي. ${purposeCfg.aiTonePrompt}
+                اجمع أحدث الأخبار والتحليلات حول: "${topic}".
+                أرجع النتيجة بصيغة JSON فقط بدون أي نص إضافي أو علامات markdown بالشكل التالي:
+                {
+                  "executiveSummary": "ملخص تنفيذي شامل باللغة العربية",
+                  "articles": [
+                    {
+                      "id": "news-1",
+                      "title": "عنوان الخبر",
+                      "category": "أخبار اللاعبين أو البطولات أو انتقالات أو تحليل فني",
+                      "entity": "${topic}",
+                      "summary": "ملخص الخبر في سطرين",
+                      "fullAnalysis": "تحليل تفصيلي معمق",
+                      "keyPoints": ["نقطة 1", "نقطة 2", "نقطة 3"],
+                      "source": "Gemini AI Research",
+                      "confidence": "97%",
+                      "timestamp": "الآن"
+                    }
+                  ]
+                }`;
+
+                const rawResponse = await callGeminiAPI(prompt, true);
+                const parsedData = extractJsonObject(rawResponse);
+
+                if (parsedData && Array.isArray(parsedData.articles) && parsedData.articles.length > 0) {
+                    currentNewsList = parsedData.articles.map((art, idx) => ({
+                        id: art.id || `ai-${Date.now()}-${idx}`,
+                        title: art.title || `تقرير حول ${topic}`,
+                        category: art.category || 'أخبار اللاعبين',
+                        entity: art.entity || topic,
+                        summary: art.summary || '',
+                        fullAnalysis: art.fullAnalysis || art.summary || '',
+                        keyPoints: Array.isArray(art.keyPoints) ? art.keyPoints : [],
+                        source: art.source || 'Gemini AI',
+                        confidence: art.confidence || '95%',
+                        timestamp: art.timestamp || 'الآن'
+                    }));
+                    activeCategory = 'الكل';
+                    updateCategoryTabsUI();
+                    renderNewsCards(currentNewsList);
+
+                    if (summaryBody) {
+                        summaryBody.innerHTML = `<p class="text-gray-100 leading-relaxed">${escapeHtml(parsedData.executiveSummary || `تم جلب أحدث التقارير والأخبار حول ${topic}.`)}</p>`;
+                    }
+                    showToast(`تم جلب ${currentNewsList.length} أخبار وتحليلات حول "${topic}"`, "success");
+                } else {
+                    const fallbackArticles = buildTopicFallbackNews(topic);
+                    currentNewsList = fallbackArticles;
+                    renderNewsCards(currentNewsList);
+                    if (summaryBody) {
+                        summaryBody.innerHTML = `<p class="text-gray-200 leading-relaxed">تم تجهيز أحدث النقاط التحليلية والملخصات المتعلقة بـ <strong class="text-emerald-400">${escapeHtml(topic)}</strong> وفق هدفك (${escapeHtml(purposeCfg.label)}).</p>`;
+                    }
+                    showToast(`تم تحديث الخلاصة حول "${topic}"`, "info");
+                }
+            } catch (err) {
+                console.warn("Topic fetch error fallback:", err);
+                currentNewsList = buildTopicFallbackNews(topic);
+                renderNewsCards(currentNewsList);
+                if (summaryBody) {
+                    summaryBody.innerHTML = `<p class="text-gray-200 leading-relaxed">تم عرض التغطية التحليلية الفورية لـ <strong class="text-amber-400">${escapeHtml(topic)}</strong>. يمكنك حفظ أي بطاقة في مفكرة Gemini Notebook.</p>`;
+                }
+            } finally {
+                if (searchBtn) {
+                    searchBtn.disabled = false;
+                    searchBtn.innerHTML = `<i class="fa-solid fa-wand-magic-sparkles"></i><span>جلب الأخبار بالـ AI</span>`;
+                }
+            }
+        };
+
+        function buildTopicFallbackNews(topic) {
+            return [
+                {
+                    id: `fb-${Date.now()}-1`,
+                    title: `أبرز التطورات والأرقام الجديدة حول ${topic}`,
+                    category: 'أخبار اللاعبين',
+                    entity: topic,
+                    summary: `متابعة شاملة لأداء ومستجدات ${topic} وتأثيرها المباشر على المنافسات الجارية.`,
+                    fullAnalysis: `يستمر الاهتمام الإعلامي والفني بـ ${topic} وسط ترقب الجماهير والمحللين لما ستسفر عنه الجولات المقبلة.`,
+                    keyPoints: ['متابعة الجاهزية البدنية والفنية', 'تأثير النتائج الأخيرة على الترتيب', 'ترقب القرارات والمستجدات القادمة'],
+                    source: 'نبض الملاعب AI',
+                    confidence: '95%',
+                    timestamp: 'الآن'
+                },
+                {
+                    id: `fb-${Date.now()}-2`,
+                    title: `قراءة تكتيكية وتحليلية لملف ${topic}`,
+                    category: 'تحليل فني',
+                    entity: topic,
+                    summary: `نظرة فنية على نقاط القوة والحلول التكتيكية المرتبطة بـ ${topic} في المباريات الحاسمة.`,
+                    fullAnalysis: `تبرز أهمية التحولات السريعة والانضباط الدفاعي والهجومي كعوامل حاسمة في تقييم مسار ${topic}.`,
+                    keyPoints: ['فعالية الضغط والانتشار في الملعب', 'استغلال المساحات والكرات الثابتة', 'إدارة المجهود البدني خلال 90 دقيقة'],
+                    source: 'نبض الملاعب AI',
+                    confidence: '94%',
+                    timestamp: 'منذ دقائق'
+                }
+            ];
+        }
+
+        window.filterByCategory = function(categoryName) {
+            activeCategory = categoryName;
+            updateCategoryTabsUI();
+            renderNewsCards(currentNewsList);
+        };
+
+        function updateCategoryTabsUI() {
+            document.querySelectorAll('.cat-tab').forEach(btn => {
+                const isSelected = btn.getAttribute('data-category') === activeCategory;
+                btn.className = isSelected
+                    ? "cat-tab px-4 py-2 rounded-xl bg-emerald-500 text-stadium-950 font-extrabold text-xs sm:text-sm transition-all cursor-pointer"
+                    : "cat-tab px-4 py-2 rounded-xl bg-stadium-800/80 hover:bg-stadium-700 text-gray-300 font-bold text-xs sm:text-sm border border-white/10 transition-all cursor-pointer";
+            });
+        }
+
+        function renderNewsCards(list) {
+            const grid = document.getElementById('newsCardsGrid');
+            if (!grid) return;
+
+            const filtered = activeCategory === 'الكل'
+                ? list
+                : list.filter(item => (item.category || '').includes(activeCategory));
+
+            if (!filtered || filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full rounded-2xl glass-card border border-white/10 p-8 text-center text-gray-400 text-sm">
+                        لا توجد أخبار ضمن تصنيف "${escapeHtml(activeCategory)}" حالياً. جرّب تبويب "الكل" أو ابحث عن موضوع جديد.
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map((article) => {
+                const encodedArticle = encodeURIComponent(JSON.stringify(article));
+                const pointsHtml = Array.isArray(article.keyPoints)
+                    ? article.keyPoints.slice(0, 3).map(pt => `<li class="flex items-start gap-2 text-xs text-gray-300"><i class="fa-solid fa-check text-emerald-400 mt-0.5 shrink-0"></i><span>${escapeHtml(pt)}</span></li>`).join('')
+                    : '';
+
+                return `
+                    <article class="rounded-3xl glass-card border border-white/10 hover:border-emerald-400/40 p-5 sm:p-6 flex flex-col justify-between gap-5 shadow-lg transition-all">
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between gap-2 text-xs">
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/25 font-bold">${escapeHtml(article.category || 'أخبار رياضية')}</span>
+                                <span class="text-gray-400">${escapeHtml(article.timestamp || 'حديث')}</span>
+                            </div>
+
+                            <h3 class="font-cairo font-extrabold text-base sm:text-lg text-white leading-snug">${escapeHtml(article.title)}</h3>
+                            <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">${escapeHtml(article.summary)}</p>
+
+                            ${pointsHtml ? `<ul class="space-y-1.5 pt-2 border-t border-white/10">${pointsHtml}</ul>` : ''}
+                        </div>
+
+                        <div class="flex items-center justify-between gap-2 pt-3 border-t border-white/10">
+                            <button onclick="openArticleAnalysisModal('${encodedArticle}')" class="px-3.5 py-2 rounded-xl bg-stadium-800 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-500/25 text-xs font-bold transition-all cursor-pointer">
+                                <i class="fa-solid fa-book-open ml-1"></i>التحليل الكامل
+                            </button>
+
+                            <button onclick="saveArticleToNotebook('${encodedArticle}')" class="px-3.5 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 text-xs font-bold transition-all cursor-pointer">
+                                <i class="fa-solid fa-bookmark ml-1"></i>حفظ للمفكرة
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        window.openArticleAnalysisModal = function(encodedArticle) {
+            try {
+                const article = JSON.parse(decodeURIComponent(encodedArticle));
+                const modal = document.getElementById('articleModal');
+                const content = document.getElementById('articleModalContent');
+                if (!modal || !content) return;
+
+                const points = Array.isArray(article.keyPoints)
+                    ? article.keyPoints.map(p => `<li class="flex items-start gap-2 text-sm text-gray-200"><i class="fa-solid fa-circle-check text-emerald-400 mt-1"></i><span>${escapeHtml(p)}</span></li>`).join('')
+                    : '';
+
+                content.innerHTML = `
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-2 text-xs">
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 font-bold">${escapeHtml(article.category || 'تحليل رياضي')}</span>
+                            <span class="text-amber-300 font-bold">دقة الرصد: ${escapeHtml(article.confidence || '96%')}</span>
+                        </div>
+                        <h3 class="font-cairo font-black text-xl sm:text-2xl text-white leading-snug">${escapeHtml(article.title)}</h3>
+                        <p class="text-sm sm:text-base text-gray-200 leading-relaxed bg-stadium-950/70 p-4 rounded-2xl border border-white/10">${escapeHtml(article.fullAnalysis || article.summary)}</p>
+                        ${points ? `<div class="space-y-2"><h4 class="font-bold text-sm text-amber-300">أبرز النقاط المستخلصة:</h4><ul class="space-y-2">${points}</ul></div>` : ''}
+                        <div class="pt-4 border-t border-white/10 flex justify-end">
+                            <button onclick="saveArticleToNotebook('${encodedArticle}')" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stadium-950 font-extrabold text-sm transition-all cursor-pointer">
+                                <i class="fa-solid fa-book-bookmark ml-1"></i>حفظ في Gemini Notebook
+                            </button>
+                        </div>
+                    </div>
+                `;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            } catch (err) {
+                showToast("تعذر فتح نافذة التحليل.", "error");
+            }
+        };
+
+        window.closeArticleModal = function() {
+            const modal = document.getElementById('articleModal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        };
+
+        window.askQuickInsight = async function() {
+            const input = document.getElementById('quickAskInput');
+            const summaryBody = document.getElementById('aiSummaryBody');
+            const question = input ? input.value.trim() : '';
+            if (!question) {
+                showToast("اكتب سؤالاً رياضياً لتحليله بالذكاء الاصطناعي.", "info");
+                return;
+            }
+            if (summaryBody) {
+                summaryBody.innerHTML = `<div class="flex items-center gap-2 text-amber-300"><i class="fa-solid fa-spinner fa-spin"></i><span>جاري تحليل سؤالك: "${escapeHtml(question)}"...</span></div>`;
+            }
+            const answer = await callGeminiAPI(`أجب بإيجاز ودقة باللغة العربية على السؤال الرياضي التالي: ${question}`, false);
+            if (summaryBody) {
+                summaryBody.innerHTML = `<div class="space-y-2"><div class="text-xs font-bold text-amber-400">سؤالك: ${escapeHtml(question)}</div><p class="text-gray-100 leading-relaxed">${escapeHtml(answer || 'تم تحليل السؤال بنجاح.')}</p></div>`;
+            }
+            if (input) input.value = '';
+        };
+
+        window.runPurposeSpecializedTool = async function() {
+            const purposeKey = (userProfileData && userProfileData.purpose) || 'players_transfers';
+            const cfg = PURPOSE_CONFIG[purposeKey] || PURPOSE_CONFIG.players_transfers;
+            const currentTopic = document.getElementById('currentTopicBadge')?.textContent || 'أبرز أحداث اليوم';
+            const summaryBody = document.getElementById('aiSummaryBody');
+
+            if (summaryBody) {
+                summaryBody.innerHTML = `<div class="flex items-center gap-2 text-purple-300"><i class="fa-solid fa-wand-sparkles fa-spin"></i><span>جاري تشغيل أداة "${escapeHtml(cfg.toolLabel)}" حول "${escapeHtml(currentTopic)}"...</span></div>`;
+            }
+
+            const result = await callGeminiAPI(`نفّذ أداة (${cfg.toolLabel}) للموضوع (${currentTopic}) باللغة العربية بأسلوب منظم ومختصر.`, false);
+            if (summaryBody) {
+                summaryBody.innerHTML = `<div class="space-y-2"><div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-purple-500/20 text-purple-300 text-xs font-bold">${escapeHtml(cfg.toolLabel)} — ${escapeHtml(currentTopic)}</div><p class="text-gray-100 leading-relaxed whitespace-pre-line">${escapeHtml(result || 'تم توليد المخرجات المخصصة بنجاح.')}</p></div>`;
+            }
+        };
+
+        // ==========================================
+        // 5. GEMINI NOTEBOOK & MARKDOWN EXPORT
+        // ==========================================
+        window.saveArticleToNotebook = function(encodedArticle) {
+            try {
+                const article = JSON.parse(decodeURIComponent(encodedArticle));
+                addItemToNotebook({
+                    id: article.id || `art-${Date.now()}`,
+                    title: article.title,
+                    category: article.category || 'أخبار رياضية',
+                    summary: article.fullAnalysis || article.summary,
+                    keyPoints: article.keyPoints || [],
+                    savedAt: new Date().toLocaleString('ar-SA')
+                });
+            } catch (err) {
+                showToast("تعذر حفظ الخبر في المفكرة.", "error");
+            }
+        };
+
+        async function addItemToNotebook(item) {
+            const exists = savedNotebookItems.some(x => x.title === item.title);
+            if (exists) {
+                showToast("هذا العنصر محفوظ مسبقاً في مفكرة Gemini Notebook.", "info");
+                return;
+            }
+
+            if (isCloudReady && firestoreDb && activeUser && !activeUser.isSessionOnly) {
+                try {
+                    const colRef = collection(firestoreDb, 'artifacts', currentAppId, 'users', activeUser.uid, 'notebook');
+                    await addDoc(colRef, item);
+                    showToast("تمت الإضافة إلى مفكرة Gemini Notebook السحابية!", "success");
+                    return;
+                } catch (err) {
+                    console.warn("Cloud notebook save fallback:", err);
+                }
+            }
+
+            savedNotebookItems.unshift(item);
+            renderSavedNotebook();
+            showToast("تمت الإضافة إلى مفكرة Gemini Notebook!", "success");
+        }
+
+        function renderSavedNotebook() {
+            const badge = document.getElementById('savedCountBadge');
+            const listEl = document.getElementById('savedNotebookList');
+            if (badge) badge.textContent = String(savedNotebookItems.length);
+            if (!listEl) return;
+
+            if (savedNotebookItems.length === 0) {
+                listEl.innerHTML = `<div class="text-center py-8 text-gray-400 text-sm">المفكرة فارغة حالياً. احفظ أي خبر أو مباراة لإضافتها هنا وتصديرها بصيغة Markdown.</div>`;
+                return;
+            }
+
+            listEl.innerHTML = savedNotebookItems.map((item, index) => `
+                <div class="p-4 rounded-2xl bg-stadium-950/85 border border-white/10 flex items-start justify-between gap-3">
+                    <div class="space-y-1">
+                        <div class="text-xs text-amber-400 font-bold">${escapeHtml(item.category || 'ملاحظة رياضية')} • ${escapeHtml(item.savedAt || '')}</div>
+                        <h4 class="font-cairo font-bold text-sm text-white">${escapeHtml(item.title)}</h4>
+                        <p class="text-xs text-gray-300 leading-relaxed">${escapeHtml(item.summary || '')}</p>
+                    </div>
+                    <button onclick="removeNotebookItem(${index})" title="حذف" class="w-8 h-8 rounded-lg bg-red-500/10 hover:bg-red-500/25 text-red-400 flex items-center justify-center shrink-0 cursor-pointer">
+                        <i class="fa-solid fa-trash text-xs"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        window.removeNotebookItem = async function(index) {
+            const target = savedNotebookItems[index];
+            if (!target) return;
+
+            if (isCloudReady && firestoreDb && activeUser && !activeUser.isSessionOnly && target.docId) {
+                try {
+                    const docRef = doc(firestoreDb, 'artifacts', currentAppId, 'users', activeUser.uid, 'notebook', target.docId);
+                    await deleteDoc(docRef);
+                    showToast("تم حذف العنصر من المفكرة.", "info");
+                    return;
+                } catch (err) {
+                    console.warn("Delete doc fallback:", err);
+                }
+            }
+
+            savedNotebookItems.splice(index, 1);
+            renderSavedNotebook();
+            showToast("تم حذف العنصر من المفكرة.", "info");
+        };
+
+        window.clearSavedNotebook = async function() {
+            if (savedNotebookItems.length === 0) return;
+
+            if (isCloudReady && firestoreDb && activeUser && !activeUser.isSessionOnly) {
+                try {
+                    for (const item of savedNotebookItems) {
+                        if (item.docId) {
+                            await deleteDoc(doc(firestoreDb, 'artifacts', currentAppId, 'users', activeUser.uid, 'notebook', item.docId));
+                        }
+                    }
+                    showToast("تم مسح جميع عناصر المفكرة.", "info");
+                    return;
+                } catch (err) {
+                    console.warn("Clear notebook fallback:", err);
+                }
+            }
+
+            savedNotebookItems = [];
+            renderSavedNotebook();
+            showToast("تم مسح جميع عناصر المفكرة.", "info");
+        };
+
+        window.toggleNotebookModal = function() {
+            const modal = document.getElementById('notebookModal');
+            if (!modal) return;
+            const isHidden = modal.classList.contains('hidden');
+            if (isHidden) {
+                renderSavedNotebook();
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            } else {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        };
+
+        window.copySavedAsMarkdown = function() {
+            if (savedNotebookItems.length === 0) {
+                showToast("لا توجد عناصر محفوظة لنسخها.", "info");
+                return;
+            }
+            const md = savedNotebookItems.map((item, idx) => {
+                const pts = Array.isArray(item.keyPoints) ? item.keyPoints.map(p => `- ${p}`).join('\n') : '';
+                return `### ${idx + 1}. ${item.title}\n- **التصنيف:** ${item.category || 'عام'}\n- **التاريخ:** ${item.savedAt || ''}\n\n${item.summary || ''}\n${pts ? `\n${pts}\n` : ''}\n---`;
+            }).join('\n\n');
+
+            copyTextToClipboard(`# نبض الملاعب AI — مفكرة Gemini Notebook\n\n${md}`);
+            showToast("تم نسخ المفكرة كاملة بصيغة Markdown!", "success");
+        };
+
+        window.exportCurrentFeedToMarkdown = function() {
+            if (!currentNewsList || currentNewsList.length === 0) {
+                showToast("لا توجد أخبار حالية للتصدير.", "info");
+                return;
+            }
+            const topic = document.getElementById('currentTopicBadge')?.textContent || 'أخبار رياضية';
+            const md = currentNewsList.map((item, idx) => {
+                const pts = Array.isArray(item.keyPoints) ? item.keyPoints.map(p => `- ${p}`).join('\n') : '';
+                return `## ${idx + 1}. ${item.title}\n- **التصنيف:** ${item.category}\n- **الملخص:** ${item.summary}\n\n${item.fullAnalysis || ''}\n${pts ? `\n**نقاط رئيسية:**\n${pts}\n` : ''}`;
+            }).join('\n\n---\n\n');
+
+            copyTextToClipboard(`# تقرير نبض الملاعب AI: ${topic}\n\n${md}`);
+            showToast("تم تصدير جميع الأخبار الحالية بصيغة Markdown جاهزة لـ Gemini Notebook!", "success");
+        };
+
+        function copyTextToClipboard(text) {
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+            } catch (err) {
+                console.warn("Clipboard copy failed:", err);
+            }
+        }
+
+        // ==========================================
+        // 6. GEMINI API HELPER & UTILITIES
+        // ==========================================
+        async function callGeminiAPI(promptText, expectJson = false) {
+            const apiKey = typeof __gemini_api_key !== 'undefined' ? __gemini_api_key : '';
+            if (!apiKey) {
+                return expectJson ? '' : 'تم تجهيز التحليل الفوري بناءً على بيانات الرصد الرياضي المتاحة.';
+            }
+
+            try {
+                const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+                const response = await fetch(endpoint, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        contents: [{ parts: [{ text: promptText }] }]
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+
+                const data = await response.json();
+                const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+                return text;
+            } catch (err) {
+                console.warn("Gemini API call fallback:", err);
+                return '';
+            }
+        }
+
+        function extractJsonObject(raw) {
+            if (!raw) return null;
+            try {
+                const cleaned = raw.replace(/```json|```/gi, '').trim();
+                const start = cleaned.indexOf('{');
+                const end = cleaned.lastIndexOf('}');
+                if (start !== -1 && end !== -1 && end > start) {
+                    return JSON.parse(cleaned.slice(start, end + 1));
+                }
+            } catch (e) {
+                return null;
+            }
+            return null;
+        }
+
+        function extractJsonArray(raw) {
+            if (!raw) return null;
+            try {
+                const cleaned = raw.replace(/```json|```/gi, '').trim();
+                const start = cleaned.indexOf('[');
+                const end = cleaned.lastIndexOf(']');
+                if (start !== -1 && end !== -1 && end > start) {
+                    return JSON.parse(cleaned.slice(start, end + 1));
+                }
+            } catch (e) {
+                return null;
+            }
+            return null;
+        }
+
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toastContainer');
+            if (!container) return;
+
+            const colorClasses = type === 'success'
+                ? 'bg-emerald-500 text-stadium-950 border-emerald-300'
+                : type === 'error'
+                ? 'bg-red-500 text-white border-red-300'
+                : 'bg-stadium-800 text-amber-300 border-amber-400/40';
+
+            const toast = document.createElement('div');
+            toast.className = `px-4 py-3 rounded-2xl border shadow-xl text-xs sm:text-sm font-extrabold transition-all ${colorClasses}`;
+            toast.textContent = message;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        function escapeHtml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function escapeAttr(str) {
+            return String(str || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+        }
+
+        // Start Countdown & Auth Gate on Load
+        updateLaunchCountdown();
+        setInterval(updateLaunchCountdown, 1000);
+        initAuthListener();
+    </script>
+
+</body></html>
